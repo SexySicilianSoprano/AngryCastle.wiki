@@ -1,0 +1,41 @@
+List of name suggestions:
+
+Swords at Dusk
+NightTime Raiders/Mayhem/...
+Bonefire Night
+
+
+# SETTING
+A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
+
+# STORY SUMMARY
+Something awful just happened and a maddened soul, failed to step into purgatory or some shit, gains power and sets chaotic energies loose while basking in his own madness. Restless spirits, skeletons, beasts and other entities appear and nearby villages are in peril. Luckily there happens to be this old dude, a real veteran monster hunter protagonist, who's going to save the day and go straight to the source of all this insanity.
+
+Protagonist save the village he's currently staying at, travel through an eerie forest with who know what's gonna take your head, clear an already devastated village from shit, step through a holy ground to reach the castle/catacombs where the source of all this madness is. 
+
+# COMBAT & MOVEMENT
+Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak a havoc. Attacks only hits in the current direction player is facing, subweapons may have an arc, longer range or other special way of 
+
+
+KYSYMYKSIÄ
+
+// COMBAT
+
+- Onko yksi vai useampia aseita? YKSI
+- Onko aseilla power-upit? TOTTAKAI
+- Onko subweaponeja/spellejä? MUUTAMA
+- Ranget, damaget, firerate? FIXED
+- Onko minkäänlaista RPG-element vai fixed? FIXED
+
+
+// LIIKKUMINEN
+
+- ClassicVania vai MetroidVania? HYBRIDI, HYPYN MANIPULOINTI
+- Vammahyppely vai vapaa hyppely? KATSO YLEMPI
+
+// MAAILMA
+
+- Lineaarinen vai free-range? LINEAARINEN/HUBI + KENTÄT
+- Fantasia vai jokin muu? FANTASIA
+- Kevyt vai raskas atmosfääri? RASKAS, PIMEÄ, KYLMÄ
+- Järjetön paha vai systemaattinen paha? JÄRJETÖN HULLUUS PAHA
