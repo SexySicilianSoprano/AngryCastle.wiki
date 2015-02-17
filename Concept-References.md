@@ -1,21 +1,20 @@
 Natural Arcade
-http://erynlasgalenphotoart.deviantart.com/art/Natural-arcade-497158787
+* http://erynlasgalenphotoart.deviantart.com/art/Natural-arcade-497158787
 
 Silence of the Fog
-http://erynlasgalenphotoart.deviantart.com/art/Silence-of-the-fog-506984580
+* http://erynlasgalenphotoart.deviantart.com/art/Silence-of-the-fog-506984580
 
 Scarlet Forest
-http://northstar76.deviantart.com/art/Scarlet-forest-514112246
+* http://northstar76.deviantart.com/art/Scarlet-forest-514112246
 The capricious road network in the game is very densely occupied by trees, bushes, and other natural obsticles that offer cover for evil monsters.
 
 To Go or Not to Go
-http://jchanders.deviantart.com/art/To-go-or-not-to-go-355407239
+* http://jchanders.deviantart.com/art/To-go-or-not-to-go-355407239
 The roads closer to towns are not as dense, but can still be haunting depending on the location.
 
 Time Stands Still
-http://www.deviantart.com/art/Time-stands-still-513001784
+* http://www.deviantart.com/art/Time-stands-still-513001784
 This sort of backdrop would be really great for some cold winter type of levels maybe in the mountains or something. Frozen skeletons attacking the player in the middle of the snow-covered woods really has a distinc feel to it.
 
-
 Fade to Grey
-http://erynlasgalenphotoart.deviantart.com/art/Fade-to-grey-496936822
+* http://erynlasgalenphotoart.deviantart.com/art/Fade-to-grey-496936822
