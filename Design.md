@@ -1,21 +1,19 @@
-List of name suggestions:
+## List of name suggestions
 
-Swords at Dusk
-NightTime Raiders/Mayhem/...
-Bonefire Night
+* Swords at Dusk
+* NightTime Raiders/Mayhem/...
+* Bonefire Night :+1: 
 
-
-# SETTING
+## SETTING
 A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 
-# STORY SUMMARY
-Something awful just happened and a maddened soul, failed to step into purgatory or some shit, gains power and sets chaotic energies loose while basking in his own madness. Restless spirits, skeletons, beasts and other entities appear and nearby villages are in peril. Luckily there happens to be this old dude, a real veteran monster hunter protagonist, who's going to save the day and go straight to the source of all this insanity.
+## STORY SUMMARY
+Something awful just happened and a maddened soul, failed to step into purgatory, gains power and sets chaotic energies loose while basking in his own madness. Restless spirits, skeletons, beasts and other entities appear and nearby villages are in peril. Luckily there happens to be an old hero, a real veteran monster hunter protagonist, who's going to save the day and go straight to the source of all this insanity.
 
-Protagonist save the village he's currently staying at, travel through an eerie forest with who know what's gonna take your head, clear an already devastated village from shit, step through a holy ground to reach the castle/catacombs where the source of all this madness is. 
+Protagonist will save the village he's currently staying at, travel through an eerie forest with who knows what's gonna take your head, clear an already devastated village from evil, and step through a holy ground to reach the castle/catacombs where the source of all this madness is. 
 
-# COMBAT & MOVEMENT
-Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak a havoc. Attacks only hits in the current direction player is facing, subweapons may have an arc, longer range or other special way of 
-
+## COMBAT & MOVEMENT
+Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak havoc with. Attacks only hit in the direction player is currently facing. Subweapons may have an arc, longer range or other special mechanic.
 
 KYSYMYKSIÄ
 
