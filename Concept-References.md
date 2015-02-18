@@ -25,4 +25,4 @@ This sort of backdrop would be really great for some cold winter type of levels 
 ### The Light Shine on Everyone Equally
 * http://janek-sedlar.deviantart.com/art/The-light-shine-on-everyone-equally-514675200
 
-The game needs a lot of different types of forests. Foggy, bright, dark, murky, snowy, and gloomy.
+The game needs a lot of different types of forests. Foggy, bright, dark, murky, ordgerly, snowy, and gloomy.
