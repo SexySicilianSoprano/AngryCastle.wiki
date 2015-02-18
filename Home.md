@@ -3,5 +3,6 @@ Angry Castle is the working title of the third game of the Oulu University of Ap
 The development is done in C++ with SDL2 and Microsoft Visual C++ Compiler. The art is mainly produced with Photoshop.
 
 ## Credits
+(If you're working on the game add your name and what you do here.)
 
-* Juha Keränen
+* Juha Keränen (programming)
