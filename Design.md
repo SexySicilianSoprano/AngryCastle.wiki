@@ -50,9 +50,27 @@ KYSYMYKSIÄ
 
 // TARINA
 - Mitä kauheaa on tapahtunut, miksi?
-- Miksi päähenkilö aikoo pelastaa kylän.
+- Miksi päähenkilö aikoo pelastaa kylän?
 - Mitä päähenkilö on tehnyt että hänestä tuli sankari?
 - Kuka on pääpahis, miksi hän aiheuttaa tarinan tapahtumat?
 - 
-// 
+// VIHOLLISET
+- Minkälaisia ovat perusviholliset?
+- Onko bosseja, minkälaisia, kentän lopussa vai milloin tahansa?
+- 
 
+// KENTÄT
+- Minkälainen tunnelma ja teema kentissä on?
+- Minkälaisia kenttiä paljon tasohyppelyä ja tutkimista?
+- Onko kentissä mahdollista mennä taaksepäin vai kerralla läpi?
+- Spawnaako viholliset uudestaan?
+- Onko kenttiä vai vapaampi rakenne?
+- Kenttien rakenne onko tarkoitus tutkia vanhoja alueita uusien taitojen ja kykyjen kanssa?
+
+// MIKSI TÄMÄ PELI
+- Miksi
+- Rakkaudestako?
+
+
+
+// 
