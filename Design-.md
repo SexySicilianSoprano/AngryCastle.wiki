@@ -24,12 +24,21 @@ KYSYMYKSIÄ
 - Onko subweaponeja/spellejä? MUUTAMA
 - Ranget, damaget, firerate? FIXED
 - Onko minkäänlaista RPG-element vai fixed? FIXED
-
+- Miten combat toimii? 
+- Powerupit ovatko ne palkintoja tyyliin megaman vai avataanko ne kokemuspisteillä/rahalla?
+- Ovatko subweaponit pysyviä vai hetkittäisiä?
+- Kerätäänkö pelissä rahaa/kokemuspisteitä, Mitä näillä tehdään?
 
 // LIIKKUMINEN
 
 - ClassicVania vai MetroidVania? HYBRIDI, HYPYN MANIPULOINTI
 - Vammahyppely vai vapaa hyppely? KATSO YLEMPI
+- Voiko pelihahmo juosta?
+- Onko tikapuilla kiipeämistä vai pelkästään hyppimistä? 
+- Entä onko muunlaista liikkumista?
+
+
+
 
 // MAAILMA
 
@@ -37,3 +46,13 @@ KYSYMYKSIÄ
 - Fantasia vai jokin muu? FANTASIA
 - Kevyt vai raskas atmosfääri? RASKAS, PIMEÄ, KYLMÄ
 - Järjetön paha vai systemaattinen paha? JÄRJETÖN HULLUUS PAHA
+
+
+// TARINA
+- Mitä kauheaa on tapahtunut, miksi?
+- Miksi päähenkilö aikoo pelastaa kylän.
+- Mitä päähenkilö on tehnyt että hänestä tuli sankari?
+- Kuka on pääpahis, miksi hän aiheuttaa tarinan tapahtumat?
+- 
+// 
+
