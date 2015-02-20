@@ -14,3 +14,5 @@ Protagonist will save the village he's currently staying at, travel through an e
 
 ## COMBAT & MOVEMENT
 Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak havoc with. Attacks only hit in the direction player is currently facing. Subweapons may have an arc, longer range or other special mechanic.
+
+* NOTE(juha): Bunch of text moved to a temp page because it was in Finnish.
