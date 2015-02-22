@@ -42,7 +42,7 @@ Straightforward, one weapon, couple of subweapons / spells and some power-ups to
 * Q(juha): How can the game story be conveyed to the player without text?
 * Q(juha): What sort of NPC's should the game have?
 
-* Q(juha): What games have a similar art style to them (not necessarily 8-bit)?
+* Q(juha): What games have a similar art styles to this game (not necessarily 8-bit)?
 * Q(juha): What sort of art style should be avoided?
 * Q(juha): What are the most important details that need to be included to the art of the game?
 * Q(juha): How is the game paced?
