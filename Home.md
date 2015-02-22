@@ -4,7 +4,7 @@ The development is done in C++ with SDL2 and Microsoft Visual C++ Compiler. The 
 
 ## Rules
 1. This Wiki is English only! If you write here be sure check it's in English.
-2. If you answer to any questions on the Wiki make them full sentences. No one or two word answers.
+2. If you answer to any questions on the Wiki make them full sentences. No one or two word answers. The questions themselves will be removed after there's a acceptible answer so the subject matter must be conveyed through the answer, as well.
 
 ## Credits
 (If you're working on the game add your name and what you do here.)
