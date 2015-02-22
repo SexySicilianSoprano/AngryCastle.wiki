@@ -1,17 +1,15 @@
 ## IMPORTANT
-
 If you answers to any of the questions on the Wiki make them full sentences. No one or two word answers. The questions themselves will be removed after there's a acceptible answer so the subject matter must be conveyed through the answer, as well.
 
 ## List of name suggestions
-
 * Swords at Dusk
 * NightTime Raiders/Mayhem/...
 * Bonefire Night :+1: 
 
-## SETTING
+## Setting
 A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 
-## STORY SUMMARY
+## Story Summary
 Something awful just happened and a maddened soul, who failed to step into purgatory, gains power and sets chaotic energies loose while basking in his own madness. Restless spirits, skeletons, beasts and other entities appear and nearby villages are in peril. Luckily there happens to be an old hero, a real veteran monster hunter protagonist, who's going to save the day and go straight to the source of all this insanity.
 
 * Q(juha): What was the awful thing that happened?
@@ -26,7 +24,7 @@ Protagonist will save the village he's currently staying at, travel through an e
 * Q(juha): Are there going to be more villages?
 * Q(juha): How does the navigation in the game work?
 
-## COMBAT & MOVEMENT
+## Combat & Movement
 Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak havoc with. Attacks only hit in the direction player is currently facing. Subweapons may have an arc, longer range or other special mechanic.
 
 * Q(juha): What is the weapon used?
