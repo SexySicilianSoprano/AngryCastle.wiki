@@ -1,6 +1,6 @@
 ## IMPORTANT
 
-If you answer to any questions on the Wiki make them full sentences. No one or two word answers. The questions themselves will be removed after there's a acceptible answer so the subject matter must be conveyed through the answer, as well.
+If you answers to any of the questions on the Wiki make them full sentences. No one or two word answers. The questions themselves will be removed after there's a acceptible answer so the subject matter must be conveyed through the answer, as well.
 
 ## List of name suggestions
 
