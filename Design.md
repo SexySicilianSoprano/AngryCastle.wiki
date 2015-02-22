@@ -30,4 +30,28 @@ Straightforward, one weapon, couple of subweapons / spells and some power-ups to
 * Q(juha): What are the subweapons / spells?
 * Q(juha): What do the power-ups power up?
 
+* Q(juha): Does the game have bosses?
+* Q(juha): What is the minimum that needs to be done for the game to be ready for release?
+* Q(juha): Is the game location real of made-up?
+* Q(juha): What are similar games in this genre?
+* Q(juha): What could be done better in this game that has been done in those games?
+
+* Q(juha): If you saw this game on Steam, what would make you buy it?
+* Q(juha): What would make you buy this game at full price?
+* Q(juha): What sort of items would make the game world feel deeper?
+* Q(juha): How can the game story be conveyed to the player without text?
+* Q(juha): What sort of NPC's should the game have?
+
+* Q(juha): What games have a similar art style to them (not necessarily 8-bit)?
+* Q(juha): What sort of art style should be avoided?
+* Q(juha): What are the most important details that need to be included to the art of the game?
+* Q(juha): How is the game paced?
+* Q(juha): What things need to happen to the player in the game?
+
+* Q(juha): What offers a break to the player from the action in the game?
+* Q(juha): What makes the player invested in the game?
+* Q(juha): What makes the player feel like theres something at stake while playing the game?
+* Q(juha): Is there a save system in the game?
+* Q(juha): How long should the game optimally be?
+
 * NOTE(juha): Bunch of text moved to a temp page because it was in Finnish.
