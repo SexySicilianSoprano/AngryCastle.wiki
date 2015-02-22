@@ -25,6 +25,8 @@ Protagonist will save the village he's currently staying at, travel through an e
 ## COMBAT & MOVEMENT
 Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak havoc with. Attacks only hit in the direction player is currently facing. Subweapons may have an arc, longer range or other special mechanic.
 
+* IMPORTANT(juha): If you answer to any questions on the Wiki make them full sentences. No one or two word answers. The questions themselves will be removed after there's a acceptible answer so the subject matter must be conveyed through the answer, as well.
+
 * Q(juha): What is the weapon used?
 * Q(juha): Can the main weapon be switched?
 * Q(juha): What are the subweapons / spells?
