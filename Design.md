@@ -1,31 +1,36 @@
 ## IMPORTANT
-If you answers to any of the questions on the Wiki make them full sentences. No one or two word answers. The questions themselves will be removed after there's a acceptible answer so the subject matter must be conveyed through the answer, as well.
+If you answers to any of the questions on the Wiki make them full sentences. No one or two word answers. The questions themselves will be removed after there's a acceptable answer so the subject matter must be conveyed through the answer, as well.
 
 ## List of name suggestions
 * Swords at Dusk
 * NightTime Raiders/Mayhem/...
 * Bonefire Night :+1: 
+* SoulCrash
+* InsaniCrash
+* MadCrash
+* Mad Spirit
 
 ## Setting
 A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 
 ## Story Summary
-Something awful just happened and a maddened soul, who failed to step into purgatory, gains power and sets chaotic energies loose while basking in his own madness. Restless spirits, skeletons, beasts and other entities appear and nearby villages are in peril. Luckily there happens to be an old hero, a real veteran monster hunter protagonist, who's going to save the day and go straight to the source of all this insanity.
 
-* Q(juha): What was the awful thing that happened?
-* Q(juha): What kind of power does the soul get and where from?
-* Q(juha): Why do the beasts, skeletons etc. appead?
-* Q(juha): What is the hero's history?
+Maddened soul of a long-dead madman manages to, by chance, manifest itself by absorbing other weaker souls and energies, becoming a Spirit of Insanity. In it's pure madness and insanity, it cannot control itself and releases majority of it's chaotic energies, spreading it across the region, reanimating the dead, corrupting living things and some inanimate objects at random, creating monstrosities that attack and destroy everything and everyone indiscriminately. The Spirit of Insanity itself still maintains a huge amount of power and keeps sucking in more souls and energies. Unless left unchecked, it could end up engulfing everything, destroying the world as we know it. No normal men can get close enough though, the deed needs a real hero, a professional.
 
-Protagonist will save the village he's currently staying at, travel through an eerie forest with who knows what's gonna take your head, clear an already devastated village from evil, and step through a holy ground to reach the castle/catacombs where the source of all this madness is. 
+Luckily, there happens to be one. Passing by a nearby village of Lumbroff, there's an old man in a coat. Little is known about this guy, except he frightens the villagers. He's in his 50's and has spent a lifetime hunting monsters. When the village is attacked, the old man draws his weapons, fights back the monsters and successfully defends the village. As he learns the cause of this attack, he decides to go for the source. It's simple to get there: just follow the path where the endless waves of monsters come from. Simple, not easy.
 
-* Q(juha): What is the village called and why is it located there?
-* Q(juha): What is the forest's name?
-* Q(juha): Are there going to be more villages?
-* Q(juha): How does the navigation in the game work?
+Story and navigation are both linear.
 
 ## Combat & Movement
 Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak havoc with. Attacks only hit in the direction player is currently facing. Subweapons may have an arc, longer range or other special mechanic.
+
+Walking / running is not too slow or not too fast to annoyance. Jumping trajectory can be changed in the middle of flight. Basic attack hits in a fixed spot in the direction player is facing. Main weapon is a large bladed, glaive-like, one-handed weapon. The hero also sports a shield he uses to block attacks and projectiles. He's got 4 subweapons. Subweapons work similarly to classic Castlevanias, one can be equipped at a time and will be lost upon picking up another one. Enemies and destroyed objects drop them along other things like health potions, mana potions (currency to use subweapons) and valuables that give points or special effects.
+Subweapons are:
+1. Fireball Volley = sends out an arc of fireballs to damage enemies. Medium fire, medium travel, medium cost and medium effect
+2. Windslice = sends a slice of wind that obliterates enemies in a straight line. Through enemies until stops at the end of the screen. Slow fire, fast travel, high cost and high effect
+3. Steel Darts = throws small darts to damage enemies in front of you. Reach is about third of the screen. Fast fire, fast travel, low cost, low effect.
+4. Improvised bomb = throws a bomb in arc, explodes upon contact with a blast radius. Medium fire, medium travel, high cost, high effect.
+5.
 
 * Q(juha): What is the weapon used?
 * Q(juha): Can the main weapon be switched?
