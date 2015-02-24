@@ -1,4 +1,4 @@
-## Level Refrences
+## Level References
 
 ### The path we once walked
 * http://fc00.deviantart.net/fs71/f/2015/055/4/e/the_path_we_once_walked_by_pajunen-d8jcs4q.jpg
