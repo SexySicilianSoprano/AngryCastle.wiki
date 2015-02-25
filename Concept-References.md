@@ -37,6 +37,23 @@ This sort of backdrop would be really great for some cold winter type of levels 
 ### Fade to Grey
 * http://erynlasgalenphotoart.deviantart.com/art/Fade-to-grey-496936822
 
+### Light In The Forest
+* http://valiunic.deviantart.com/art/Light-In-The-Forest-367585497
+
+### Foggy Woods III
+* http://valiunic.deviantart.com/art/Foggy-Woods-III-273490079
+
+### Mystical Forest
+* http://valiunic.deviantart.com/art/Mystical-Forest-304253555
+
+### Mystical Forest II
+*http://valiunic.deviantart.com/art/Mystical-Forest-II-304725103
+
+### Way through the fog
+* http://valiunic.deviantart.com/art/Way-through-the-fog-330051085
+
+If the game could have a railroad, that would be excellent.
+
 ### The Light Shine on Everyone Equally
 * http://janek-sedlar.deviantart.com/art/The-light-shine-on-everyone-equally-514675200
 
