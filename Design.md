@@ -62,4 +62,28 @@ Subweapons are:
 * Q(juha): Is there a save system in the game?
 * Q(juha): How long should the game optimally be?
 
+* Q(juha): How could the navigation be made more about exploration?
+* Q(juha): How did the main character start as a monster hunter?
+* Q(juha): Are these monsters similar to what the main character has fought before?
+* Q(juha): What sort of monsters are there? Why?
+* Q(juha): How would the Spirit of Insanity engulf the whole world? Does something make it grow?
+
+* Q(juha): Why does the main character want to go for the source of this evil? Why does he care?
+* Q(juha): Is the old man skillful with any weapon or mainly the one he already has?
+* Q(juha): Where did he get the subweapons?
+* Q(juha): Could the obvious magic be removed somehow in favor of a more subtle flavor of magic?
+* Q(juha): How endless is the wave of monsters, really? Is there a limit to them (the amount of graves)?
+
+* Q(juha): How could a brute force gameplay be made more fun?
+* Q(juha): What games do heavy hitting well and why?
+* Q(juha): What little details could make the world feel more grim?
+* Q(juha): How do you convey to the player that the world is a dangerous place to normal people without using words or doing cutscenes?
+* Q(juha): What things the player should know about the world to get the player more invested?
+
+* Q(juha): What are the kind of things that normally in a game make the world feel more deep?
+* Q(juha): Could the subweapons all be made melee-attacks instead of magic?
+* Q(juha): Does the player really need magic or would he rather be more suspicious of it?
+* Q(juha): If the player uses magic, what kind of things would make it less corny?
+* Q(juha): Do the monsters fight against their own will?
+
 * NOTE(juha): Bunch of text moved to a temp page because it was in Finnish.
