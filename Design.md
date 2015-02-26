@@ -15,7 +15,7 @@ A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 
 * NOTE(juha): There could be people from two kingdoms. One is very organized and functional, but only the people on high places really know what's going on. Another, smaller, kingdom sees them as corrupt and they are also a lot more intelligent and free.
 
-* Q(juha): Is the game location real of made-up?
+* Q(juha): Is the game location real or made-up?
 * Q(juha): What sort of items would make the game world feel deeper?
 * Q(juha): What sort of NPC's should the game have?
 * Q(juha): How did the main character start as a monster hunter?
