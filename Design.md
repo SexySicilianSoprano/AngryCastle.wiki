@@ -86,4 +86,28 @@ Subweapons are:
 * Q(juha): If the player uses magic, what kind of things would make it less corny?
 * Q(juha): Do the monsters fight against their own will?
 
+* Q(juha): Who was the madman?
+* Q(juha): Does the past of the madman come into play in the plot?
+* Q(juha): How does a dead man absorb souls? What is involved?
+* Q(juha): Does the spirit have a motivation of some sort or is it just chaos?
+* Q(juha): Can anyone try to utilize the spirit?
+
+* Q(juha): What sort of inanimate objects does the insanity corrupt and how?
+* Q(juha): How do the living change?
+* Q(juha): Are there degrees of insanity that things can have?
+* Q(juha): What kind of things protect things from insanity?
+* Q(juha): Can the insanity take over the player somehow?
+
+* Q(juha): What kind of village is Lumbroff? What's the economy there etc.?
+* Q(juha): What are the surroundings like?
+* Q(juha): Does the game get gradually darker or are there moments of light?
+* Q(juha): Does the environment has something to do with what kind of monsters exist there?
+* Q(juha): Are the monsters all weird and new or something from the folklores? If the latter, how would that work?
+
+* Q(juha): What kind of powerups are there?
+* Q(juha): Do the powerups give stats changes or something more mechanical?
+* Q(juha): How can mechanical powerups be made interesting but yet simplistic?
+* Q(juha): Can the powerups affect the sideweapons?
+* Q(juha): Can the powerups affect the monster behavior?
+
 * NOTE(juha): Bunch of text moved to a temp page because it was in Finnish.
