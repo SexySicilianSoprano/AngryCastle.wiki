@@ -21,6 +21,8 @@ Luckily, there happens to be one. Passing by a nearby village of Lumbroff, there
 
 Story and navigation are both linear.
 
+* NOTE(juha): There could be people from two kingdoms. One is very organized and functional, but only the people on high places really know what's going on. Another, smaller, kingdom sees them as corrupt and they are also a lot more intelligent and free.
+
 ## Combat & Movement
 Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak havoc with. Attacks only hit in the direction player is currently facing. Subweapons may have an arc, longer range or other special mechanic.
 
