@@ -13,6 +13,29 @@ If you answers to any of the questions on the Wiki make them full sentences. No 
 ## Setting
 A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 
+* NOTE(juha): There could be people from two kingdoms. One is very organized and functional, but only the people on high places really know what's going on. Another, smaller, kingdom sees them as corrupt and they are also a lot more intelligent and free.
+
+* Q(juha): Is the game location real of made-up?
+* Q(juha): What sort of items would make the game world feel deeper?
+* Q(juha): What sort of NPC's should the game have?
+* Q(juha): How did the main character start as a monster hunter?
+* Q(juha): Why does the main character want to go for the source of this evil? Why does he care?
+* Q(juha): How endless is the wave of monsters, really? Is there a limit to them (the amount of graves)?
+* Q(juha): What little details could make the world feel more grim?
+* Q(juha): How do you convey to the player that the world is a dangerous place to normal people without using words or doing cutscenes?
+* Q(juha): What things the player should know about the world to get the player more invested?
+* Q(juha): What are the kind of things that normally in a game make the world feel more deep?
+* Q(juha): Does the player really need magic or would he rather be more suspicious of it?
+* Q(juha): Who was the madman?
+* Q(juha): How does a dead man absorb souls? What is involved?
+* Q(juha): Does the spirit have a motivation of some sort or is it just chaos?
+* Q(juha): What sort of inanimate objects does the insanity corrupt and how?
+* Q(juha): How do the living change?
+* Q(juha): Are there degrees of insanity that things can have?
+* Q(juha): What kind of village is Lumbroff? What's the economy there etc.?
+* Q(juha): What are the surroundings like?
+* Q(juha): Does the environment has something to do with what kind of monsters exist there?
+
 ## Story Summary
 
 Maddened soul of a long-dead madman manages to, by chance, manifest itself by absorbing other weaker souls and energies, becoming a Spirit of Insanity. In it's pure madness and insanity, it cannot control itself and releases majority of it's chaotic energies, spreading it across the region, reanimating the dead, corrupting living things and some inanimate objects at random, creating monstrosities that attack and destroy everything and everyone indiscriminately. The Spirit of Insanity itself still maintains a huge amount of power and keeps sucking in more souls and energies. Unless left unchecked, it could end up engulfing everything, destroying the world as we know it. No normal men can get close enough though, the deed needs a real hero, a professional.
@@ -21,7 +44,17 @@ Luckily, there happens to be one. Passing by a nearby village of Lumbroff, there
 
 Story and navigation are both linear.
 
-* NOTE(juha): There could be people from two kingdoms. One is very organized and functional, but only the people on high places really know what's going on. Another, smaller, kingdom sees them as corrupt and they are also a lot more intelligent and free.
+* Q(juha): How can the game story be conveyed to the player without text?
+* Q(juha): How is the game paced?
+* Q(juha): What things need to happen to the player in the game?
+* Q(juha): What offers a break to the player from the action in the game?
+* Q(juha): What makes the player invested in the game?
+* Q(juha): What makes the player feel like theres something at stake while playing the game?
+* Q(juha): How long should the game optimally be?
+* Q(juha): How could the navigation be made more about exploration?
+* Q(juha): Does the past of the madman come into play in the plot?
+* Q(juha): Can anyone try to utilize the spirit?
+* Q(juha): Does the game get gradually darker or are there moments of light?
 
 ## Combat & Movement
 Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak havoc with. Attacks only hit in the direction player is currently facing. Subweapons may have an arc, longer range or other special mechanic.
@@ -34,82 +67,47 @@ Subweapons are:
 3. Steel Darts = throws small darts to damage enemies in front of you. Reach is about third of the screen. Fast fire, fast travel, low cost, low effect.
 4. Improvised bomb = throws a bomb in arc, explodes upon contact with a blast radius. Medium fire, medium travel, high cost, high effect.
 
-
 * Q(juha): What is the weapon used?
 * Q(juha): Can the main weapon be switched?
 * Q(juha): What are the subweapons / spells?
 * Q(juha): What do the power-ups power up?
-
-* Q(juha): Does the game have bosses?
-* Q(juha): What is the minimum that needs to be done for the game to be ready for release?
-* Q(juha): Is the game location real of made-up?
-* Q(juha): What are similar games in this genre?
-* Q(juha): What could be done better in this game that has been done in those games?
-
-* Q(juha): If you saw this game on Steam, what would make you buy it?
-* Q(juha): What would make you buy this game at full price?
-* Q(juha): What sort of items would make the game world feel deeper?
-* Q(juha): How can the game story be conveyed to the player without text?
-* Q(juha): What sort of NPC's should the game have?
-
-* Q(juha): What games have a similar art styles to this game (not necessarily 8-bit)?
-* Q(juha): What sort of art style should be avoided?
-* Q(juha): What are the most important details that need to be included to the art of the game?
-* Q(juha): How is the game paced?
-* Q(juha): What things need to happen to the player in the game?
-
-* Q(juha): What offers a break to the player from the action in the game?
-* Q(juha): What makes the player invested in the game?
-* Q(juha): What makes the player feel like theres something at stake while playing the game?
-* Q(juha): Is there a save system in the game?
-* Q(juha): How long should the game optimally be?
-
-* Q(juha): How could the navigation be made more about exploration?
-* Q(juha): How did the main character start as a monster hunter?
-* Q(juha): Are these monsters similar to what the main character has fought before?
-* Q(juha): What sort of monsters are there? Why?
-* Q(juha): How would the Spirit of Insanity engulf the whole world? Does something make it grow?
-
-* Q(juha): Why does the main character want to go for the source of this evil? Why does he care?
 * Q(juha): Is the old man skillful with any weapon or mainly the one he already has?
 * Q(juha): Where did he get the subweapons?
 * Q(juha): Could the obvious magic be removed somehow in favor of a more subtle flavor of magic?
-* Q(juha): How endless is the wave of monsters, really? Is there a limit to them (the amount of graves)?
-
 * Q(juha): How could a brute force gameplay be made more fun?
 * Q(juha): What games do heavy hitting well and why?
-* Q(juha): What little details could make the world feel more grim?
-* Q(juha): How do you convey to the player that the world is a dangerous place to normal people without using words or doing cutscenes?
-* Q(juha): What things the player should know about the world to get the player more invested?
-
-* Q(juha): What are the kind of things that normally in a game make the world feel more deep?
 * Q(juha): Could the subweapons all be made melee-attacks instead of magic?
-* Q(juha): Does the player really need magic or would he rather be more suspicious of it?
 * Q(juha): If the player uses magic, what kind of things would make it less corny?
-* Q(juha): Do the monsters fight against their own will?
-
-* Q(juha): Who was the madman?
-* Q(juha): Does the past of the madman come into play in the plot?
-* Q(juha): How does a dead man absorb souls? What is involved?
-* Q(juha): Does the spirit have a motivation of some sort or is it just chaos?
-* Q(juha): Can anyone try to utilize the spirit?
-
-* Q(juha): What sort of inanimate objects does the insanity corrupt and how?
-* Q(juha): How do the living change?
-* Q(juha): Are there degrees of insanity that things can have?
-* Q(juha): What kind of things protect things from insanity?
-* Q(juha): Can the insanity take over the player somehow?
-
-* Q(juha): What kind of village is Lumbroff? What's the economy there etc.?
-* Q(juha): What are the surroundings like?
-* Q(juha): Does the game get gradually darker or are there moments of light?
-* Q(juha): Does the environment has something to do with what kind of monsters exist there?
-* Q(juha): Are the monsters all weird and new or something from the folklores? If the latter, how would that work?
-
 * Q(juha): What kind of powerups are there?
 * Q(juha): Do the powerups give stats changes or something more mechanical?
 * Q(juha): How can mechanical powerups be made interesting but yet simplistic?
 * Q(juha): Can the powerups affect the sideweapons?
 * Q(juha): Can the powerups affect the monster behavior?
+
+## Mechanics
+
+* Q(juha): Is there a save system in the game?
+* Q(juha): What kind of things protect things from insanity?
+* Q(juha): Can the insanity take over the player somehow?
+
+## Enemies
+
+* Q(juha): Does the game have bosses?
+* Q(juha): Are these monsters similar to what the main character has fought before?
+* Q(juha): What sort of monsters are there? Why?
+* Q(juha): How would the Spirit of Insanity engulf the whole world? Does something make it grow?
+* Q(juha): Do the monsters fight against their own will?
+* Q(juha): Are the monsters all weird and new or something from the folklores? If the latter, how would that work?
+
+## Production
+
+* Q(juha): What is the minimum that needs to be done for the game to be ready for release?
+* Q(juha): What are similar games in this genre?
+* Q(juha): What could be done better in this game that has been done in those games?
+* Q(juha): If you saw this game on Steam, what would make you buy it?
+* Q(juha): What would make you buy this game at full price?
+* Q(juha): What games have a similar art styles to this game (not necessarily 8-bit)?
+* Q(juha): What sort of art style should be avoided?
+* Q(juha): What are the most important details that need to be included to the art of the game?
 
 * NOTE(juha): Bunch of text moved to a temp page because it was in Finnish.
