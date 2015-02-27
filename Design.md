@@ -46,7 +46,8 @@ Maddened soul of a long-dead madman manages to, by chance, manifest itself by ab
 
 Luckily, there happens to be one. Passing by a nearby village of Lumbroff, there's an old man in a coat. Little is known about this guy, except he frightens the villagers. He's in his 50's and has spent a lifetime hunting monsters. When the village is attacked, the old man draws his weapons, fights back the monsters and successfully defends the village. As he learns the cause of this attack, he decides to go for the source. It's simple to get there: just follow the path where the endless waves of monsters come from. Simple, not easy.
 
-Story and navigation are both linear.
+Story is liner, navigation is unlinear.
+
 * Story Elements and/or possibly features
 * NOTE(joona): The maddened soul of long-dead madman is awaken by a foolhardy member of small dead-worshiping cult. Almost all the cult's members are killed when the Maddened Soul becomes the Spirit of Insanity, absorbing their energies. The only survivor is the soul itself, and this certain foolhardy member. The hero meets this foolhardy member at a tavern or someplace and finds out that he has gone either insane and quiet or bragging and loud about how he managed to wake up a big bad demon.
 
