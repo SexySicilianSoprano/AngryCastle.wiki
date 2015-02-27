@@ -10,3 +10,4 @@ The development is done in C++ with SDL2 and Microsoft Visual C++ Compiler. The 
 (If you're working on the game add your name and what you do here.)
 
 * Juha Keränen (programming, design)
+* Joona Kela (graphics, design)
