@@ -27,6 +27,7 @@ A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 * Q(juha): What are the kind of things that normally in a game make the world feel more deep?
 * Q(juha): Does the player really need magic or would he rather be more suspicious of it?
 * Q(juha): Who was the madman?
+* A(joona): He is certainly NOT hero's lost brother. Too much of a cliche.
 * Q(juha): How does a dead man absorb souls? What is involved?
 * Q(juha): Does the spirit have a motivation of some sort or is it just chaos?
 * Q(juha): What sort of inanimate objects does the insanity corrupt and how?
