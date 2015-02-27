@@ -44,7 +44,7 @@ Luckily, there happens to be one. Passing by a nearby village of Lumbroff, there
 
 Story and navigation are both linear.
 
-* NOTE(joona): The maddened soul of long-dead madman is awaken by a foolhardy member of small dead-worshiping cult. Almost all the cult's members are killed when the Maddened Soul becomes the Spirit of Insanity, absorbing their energies. The only survivor is the soul itself, and this certain foolhardy member. 
+* NOTE(joona): The maddened soul of long-dead madman is awaken by a foolhardy member of small dead-worshiping cult. Almost all the cult's members are killed when the Maddened Soul becomes the Spirit of Insanity, absorbing their energies. The only survivor is the soul itself, and this certain foolhardy member. The hero meets this foolhardy member at a tavern or someplace and finds out that he has gone either insane and quiet or bragging and loud how he managed to wake up a big bad demon.
 
 * Q(juha): How can the game story be conveyed to the player without text?
 * Q(juha): How is the game paced?
