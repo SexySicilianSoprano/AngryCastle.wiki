@@ -13,6 +13,8 @@ If you answers to any of the questions on the Wiki make them full sentences. No 
 ## Setting
 A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 
+* NOTE(juha): Some peaceful/wonderful-sounding place that is really corrupted. The contrast gives it weight.
+
 * NOTE(juha): There could be people from two kingdoms. One is very organized and functional, but only the people on high places really know what's going on. Another, smaller, kingdom sees them as corrupt and they are also a lot more intelligent and free.
 
 The game is set in a fantasy world inspired by middle and eastern european cultures, history, lore and folkstories. It's a grim and dark world, filled with beasts, monsters and clearly not enough daylight. There are some calamities like monster infestations and whatnot that don't exist in our world.
