@@ -64,6 +64,11 @@ Story is liner, navigation is unlinear.
 * Q(juha): Does the past of the madman come into play in the plot?
 * Q(juha): Can anyone try to utilize the spirit?
 * Q(juha): Does the game get gradually darker or are there moments of light?
+* Q(juha): How could the remaining cultist come into play later?
+* Q(juha): Could the remaining cultist have some special sort of insanity?
+* Q(juha): What sort of reward is there at the end for the player?
+* Q(juha): Are the villagers helpful or do they only think of themselves?
+* Q(juha): How does the main character communicate with spirits?
 
 ## Combat & Movement
 Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak havoc with. Attacks only hit in the direction player is currently facing. Subweapons may have an arc, longer range or other special mechanic.
