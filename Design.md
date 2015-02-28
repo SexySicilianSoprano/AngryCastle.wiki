@@ -15,11 +15,7 @@ A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 
 * NOTE(juha): Some peaceful/wonderful-sounding place that is really corrupted. The contrast gives it weight.
 
-* NOTE(juha): There could be people from two kingdoms. One is very organized and functional, but only the people on high places really know what's going on. Another, smaller, kingdom sees them as corrupt and they are also a lot more intelligent and free.
-
 The game is set in a fantasy world inspired by middle and eastern european cultures, history, lore and folkstories. It's a grim and dark world, filled with beasts, monsters and clearly not enough daylight. There are some calamities like monster infestations and whatnot that don't exist in our world.
-
-The game has 
 
 * Q(juha): What sort of items would make the game world feel deeper?
 * Q(juha): What sort of NPC's should the game have?
@@ -100,8 +96,13 @@ Subweapons are:
 ## Mechanics
 
 * Q(juha): Is there a save system in the game?
-* Q(juha): What kind of things protect things from insanity?
+* Q(juha): What kind of things protect from insanity?
 * Q(juha): Can the insanity take over the player somehow?
+* Q(juha): Does the player have map or are there just signposts along the way?
+* Q(juha): Is there a password-system?
+* Q(juha): Has the insanity done everything in the game already or is it still a threat?
+* Q(juha): Is the insanity spreading if the player does something wrong?
+* Q(juha): Are there things in the world that the player can interact with?
 
 ## Enemies
 
