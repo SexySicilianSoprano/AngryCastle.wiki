@@ -112,6 +112,11 @@ Subweapons are:
 * Q(juha): How would the Spirit of Insanity engulf the whole world? Does something make it grow?
 * Q(juha): Do the monsters fight against their own will?
 * Q(juha): Are the monsters all weird and new or something from the folklores? If the latter, how would that work?
+* Q(juha): How could the skeletons be made more creepy and less corny?
+* Q(juha): All games have the same mobs, how can we make them have more of an impact?
+* Q(juha): Since the game has a lot of forests, what are all the monsters that forests generally can hold?
+* Q(juha): What can make an enemy that has one or two hitpoints challenging?
+* Q(juha): Besides melee combat, how do the enemies fight the player?
 
 ## Production
 
