@@ -68,7 +68,15 @@ Story is liner, navigation is unlinear.
 ## Combat & Movement
 Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak havoc with. Attacks only hit in the direction player is currently facing. Subweapons may have an arc, longer range or other special mechanic.
 
-Walking / running is not too slow or not too fast to annoyance. Jumping trajectory can be changed in the middle of flight. Basic attack hits in a fixed spot in the direction player is facing. Main weapon is a large bladed, glaive-like, one-handed weapon. The hero also sports a shield he uses to block attacks and projectiles. He's got 4 subweapons. Subweapons work similarly to classic Castlevanias, one can be equipped at a time and will be lost upon picking up another one. Enemies and destroyed objects drop them along other things like health potions, mana potions (currency to use subweapons) and valuables that give points or special effects.
+Walking / running is not too slow or not too fast to annoyance. Jumping trajectory can be changed in the middle of flight.
+
+* Q(juha): Can the player hide from the enemies?
+* Q(juha): Can the player climb walls?
+* Q(juha): How can the movement convey that the character is a gruff old warrior?
+* Q(juha): Can the player swim?
+* Q(juha): What are important things to consider when designing jumping for the player?
+
+Basic attack hits in a fixed spot in the direction player is facing. Main weapon is a large bladed, glaive-like, one-handed weapon. The hero also sports a shield he uses to block attacks and projectiles. He's got 4 subweapons. Subweapons work similarly to classic Castlevanias, one can be equipped at a time and will be lost upon picking up another one. Enemies and destroyed objects drop them along other things like health potions, mana potions (currency to use subweapons) and valuables that give points or special effects.
 Subweapons are:
 
 1. Fireball Volley = sends out an arc of fireballs to damage enemies. Medium fire, medium travel, medium cost and medium effect
