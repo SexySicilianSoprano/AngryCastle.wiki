@@ -5,6 +5,8 @@
 
 * http://miguel-santos.deviantart.com/art/Into-the-Future-517093454
 
+* http://kuschelirmel-stock.deviantart.com/art/Find-Your-Way-09-515491897
+
 ### Spring Melt
 * http://celem.deviantart.com/art/Stock-Spring-Melt-456842840
 
