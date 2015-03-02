@@ -130,6 +130,7 @@ Subweapons are:
 * Q(juha): Since the game has a lot of forests, what are all the monsters that forests generally can hold?
 * Q(juha): What can make an enemy that has one or two hitpoints challenging?
 * Q(juha): Besides melee combat, how do the enemies fight the player?
+* NOTE(joona): Here's a good looking enemy: http://i0.wp.com/pulptastic.com/wp-content/uploads/2015/02/popcorn.jpg?resize=465%2C474
 
 ## Production
 
