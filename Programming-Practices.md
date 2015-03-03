@@ -36,7 +36,13 @@ Generic comments are used to help the reader to understand the code in a similar
     	// code
     }
 
-### If Structures
+### Loop Structures
+
+	while (SDL_PollEvent(&event)) {
+	    // code
+	}
+
+### If-Else Structures
 
 	if (fullscreen) {
 		window_flag = SDL_WINDOW_FULLSCREEN;
