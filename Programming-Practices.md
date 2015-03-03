@@ -22,6 +22,8 @@ Generic comments are used to help the reader to understand the code in a similar
 
 ### Classes
 
+### Methods
+
 	Window::Window(int newWidth, int newHeight,
 				   std::string title, bool fullscreen):
 		window(nullptr),
@@ -30,7 +32,6 @@ Generic comments are used to help the reader to understand the code in a similar
 		height(newHeight) {
 		resize(width, height, title, fullscreen);
 	}
-### Methods
 
     void Window::refresh() {
     	// code
