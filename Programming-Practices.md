@@ -50,3 +50,14 @@ Generic comments are used to help the reader to understand the code in a similar
 	} else {
 		window_flag = SDL_WINDOW_SHOWN;
 	}
+
+### Exceptions
+
+	SDL_Renderer *Window::getRenderer() {
+		if (!renderer) {
+			throw "getRenderer: Renderer could not be found.";
+			return nullptr;
+		}
+
+		return renderer;
+	}
