@@ -22,10 +22,14 @@ Generic comments are used to help the reader to understand the code in a similar
 
 ### Methods
 
-
-
     void Window::refresh() {
     	// code
     }
 
+### If Structures
 
+	if (fullscreen) {
+		window_flag = SDL_WINDOW_FULLSCREEN;
+	} else {
+		window_flag = SDL_WINDOW_SHOWN;
+	}
