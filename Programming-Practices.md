@@ -22,6 +22,10 @@ Generic comments are used to help the reader to understand the code in a similar
 
 ### Methods
 
-`void Window::refresh() {`
-	`// code`
-`}`
+
+
+    void Window::refresh() {
+    	// code
+    }
+
+
