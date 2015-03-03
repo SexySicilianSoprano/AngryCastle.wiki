@@ -23,7 +23,7 @@ Generic comments are used to help the reader to understand the code in a similar
 ### Classes
 
 	Window::Window(int newWidth, int newHeight,
-				     std::string title, bool fullscreen):
+				   std::string title, bool fullscreen):
 		window(nullptr),
 		renderer(nullptr),
 		width(newWidth),
