@@ -17,3 +17,11 @@ NOTE marking is used in header or source file on a specific row to help the read
 
 ### Generic Comments
 Generic comments are used to help the reader to understand the code in a similar fashion to NOTE markings. It is not necessary to name generic comments. One to two row comments should use `//` notation while comments longer than that use `/* */` notation.
+
+## Code Stylings
+
+### Methods
+
+`void Window::refresh() {`
+	`// code`
+`}`
