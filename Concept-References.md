@@ -7,6 +7,8 @@
 
 * http://kuschelirmel-stock.deviantart.com/art/Find-Your-Way-09-515491897
 
+* http://tvurk.deviantart.com/art/The-Turning-Point-517740913
+
 ### Spring Melt
 * http://celem.deviantart.com/art/Stock-Spring-Melt-456842840
 
