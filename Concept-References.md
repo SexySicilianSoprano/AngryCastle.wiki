@@ -9,6 +9,8 @@
 
 * http://tvurk.deviantart.com/art/The-Turning-Point-517740913
 
+* http://bojkovski.deviantart.com/art/Lost-in-Cold-Dreams-V2-518341870
+
 ### Spring Melt
 * http://celem.deviantart.com/art/Stock-Spring-Melt-456842840
 
