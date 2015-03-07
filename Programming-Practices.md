@@ -30,7 +30,7 @@ Generic comments are used to help the reader to understand the code in a similar
 		renderer(nullptr),
 		width(newWidth),
 		height(newHeight) {
-		resize(width, height, title, fullscreen);
+		    resize(width, height, title, fullscreen);
 	}
 
     void Window::refresh() {
