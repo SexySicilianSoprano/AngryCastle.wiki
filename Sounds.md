@@ -1,0 +1,1 @@
+When wav files are saved with Reaper, they need to be 8 bit PCM version instead of the default 16 bit PCM.
