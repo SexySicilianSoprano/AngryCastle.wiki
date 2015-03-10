@@ -1,0 +1,1 @@
+* Game resolution: 400 x 240
