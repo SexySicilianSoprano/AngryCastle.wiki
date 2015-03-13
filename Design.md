@@ -17,6 +17,8 @@ A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 
 The game is set in a fantasy world inspired by middle and eastern european cultures, history, lore and folkstories. It's a grim and dark world, filled with beasts, monsters and clearly not enough daylight. There are some calamities like monster infestations and whatnot that don't exist in our world.
 
+Game has two types of NPCs: Hostile and Friendly. Hostile being the enemies that try to kill the progatonist and Friendly being either background NPCs, like villagers that run around or tell the protagonist to do something, or shopkeepers that sell you items to aid you in your quest.
+
 * Q(juha): What sort of items would make the game world feel deeper?
 * Q(juha): What sort of NPC's should the game have?
 * Q(juha): How did the main character start as a monster hunter?
