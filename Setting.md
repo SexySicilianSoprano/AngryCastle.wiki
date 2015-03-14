@@ -35,25 +35,38 @@ The game features items and weapons that are fantasy-based in nature but believa
 ## Level References
 
 ### Filmoor Road
+
 Filmoor Road, west from Lumbroff, is at first rather peaceful-looking but soon turn into a barren, gray wasteland.
+
 * (Road 1) http://jjpeabody.deviantart.com/art/Overgrown-2-516805249
 * (Road 1) http://miguel-santos.deviantart.com/art/Into-the-Future-517093454
 * (Road 2) http://vint26.deviantart.com/art/Evening-Majesty-513411005
 * (Road 2) http://tomazklemensak.deviantart.com/art/Icelandic-pyramid-513451786
+* (Road 2) http://seianti.deviantart.com/art/Old-road-518802830
+* (Road 2) http://patimakowska.deviantart.com/art/Vik-i-Myrdal-II-514148243
 * (Road 3) http://michaelthien.deviantart.com/art/Legendary-Tree-514120544
 * (Road 3) http://capturingthenight.deviantart.com/art/Cathedral-Panorama-517167282
 * (Road 3) http://capturingthenight.deviantart.com/art/The-Cathedral-515632717
 
-### Overgrown 2
+### Hamond Road
+Hamond Road, leading east to the sea, is at first very calm-looking with some trees here and there and a lot of open landscape. Then it turns into a bit darker piece of scenary with pinetrees, hillsides, cliffs, and difficult terrain.
 
-* http://kuschelirmel-stock.deviantart.com/art/Find-Your-Way-09-515491897
-
-* http://tvurk.deviantart.com/art/The-Turning-Point-517740913
-
-* http://bojkovski.deviantart.com/art/Lost-in-Cold-Dreams-V2-518341870
+* (Road 1) http://schwarzwieebenholz.deviantart.com/art/The-End-is-Near-516017482
+* (Road 1) http://my-shots.deviantart.com/art/Old-Bridge-514661212
+* (Road 1) http://miirex.deviantart.com/art/Forest-secrets-513639626
+* (Road 1) http://valiunic.deviantart.com/art/Mystical-Forest-304253555
+* (Road 1) http://valiunic.deviantart.com/art/Mystical-Forest-II-304725103
+* (Road 2) http://alvarogj.deviantart.com/art/On-the-other-side-of-the-road-515780539
+* (Road 2) http://janek-sedlar.deviantart.com/art/The-light-shine-on-everyone-equally-514675200
+* (Road 2) http://kuschelirmel-stock.deviantart.com/art/Find-Your-Way-09-515491897
+* (Road 3) http://bojkovski.deviantart.com/art/Lost-in-Cold-Dreams-V2-518341870
+* (Road 3) http://jchanders.deviantart.com/art/To-go-or-not-to-go-355407239
+* 
 
 ### Spring Melt
 * http://celem.deviantart.com/art/Stock-Spring-Melt-456842840
+
+* http://tvurk.deviantart.com/art/The-Turning-Point-517740913
 
 ### The path we once walked
 * http://fc00.deviantart.net/fs71/f/2015/055/4/e/the_path_we_once_walked_by_pajunen-d8jcs4q.jpg
@@ -79,11 +92,6 @@ Desceptive forest.
 
 The capricious road network in the game is very densely occupied by trees, bushes, and other natural obsticles that offer cover for evil monsters.
 
-### To Go or Not to Go
-* http://jchanders.deviantart.com/art/To-go-or-not-to-go-355407239
-
-The roads closer to towns are not as dense, but can still be haunting depending on the location.
-
 ### Time Stands Still
 * http://www.deviantart.com/art/Time-stands-still-513001784
 
@@ -99,17 +107,9 @@ This sort of backdrop would be really great for some cold winter type of levels 
 * http://valiunic.deviantart.com/art/Foggy-Woods-III-273490079
 
 ### Mystical Forest
-* http://valiunic.deviantart.com/art/Mystical-Forest-304253555
-
-### Mystical Forest II
-*http://valiunic.deviantart.com/art/Mystical-Forest-II-304725103
-
 ### Way through the fog
 * http://valiunic.deviantart.com/art/Way-through-the-fog-330051085
 
 If the game could have a railroad, that would be excellent.
-
-### The Light Shine on Everyone Equally
-* http://janek-sedlar.deviantart.com/art/The-light-shine-on-everyone-equally-514675200
 
 The game needs a lot of different types of forests. Foggy, bright, dark, murky, ordgerly, snowy, and gloomy.
