@@ -61,55 +61,22 @@ Hamond Road, leading east to the sea, is at first very calm-looking with some tr
 * (Road 2) http://kuschelirmel-stock.deviantart.com/art/Find-Your-Way-09-515491897
 * (Road 3) http://bojkovski.deviantart.com/art/Lost-in-Cold-Dreams-V2-518341870
 * (Road 3) http://jchanders.deviantart.com/art/To-go-or-not-to-go-355407239
-* 
 
-### Spring Melt
+### Erreck Road
+
+* http://nelleke.deviantart.com/art/Follow-The-Light-515792607
+
+### Other
 * http://celem.deviantart.com/art/Stock-Spring-Melt-456842840
-
 * http://tvurk.deviantart.com/art/The-Turning-Point-517740913
-
-### The path we once walked
 * http://fc00.deviantart.net/fs71/f/2015/055/4/e/the_path_we_once_walked_by_pajunen-d8jcs4q.jpg
-
-### Serenity
 * http://bojkovski.deviantart.com/art/Serenity-515991022
-
-A level by the seaside.
-
-### Seyyah
 * http://memed.deviantart.com/art/Seyyah-516010237
-
-Desceptive forest.
-
-### Natural Arcade
 * http://erynlasgalenphotoart.deviantart.com/art/Natural-arcade-497158787
-
-### Silence of the Fog
 * http://erynlasgalenphotoart.deviantart.com/art/Silence-of-the-fog-506984580
-
-### Scarlet Forest
 * http://northstar76.deviantart.com/art/Scarlet-forest-514112246
-
-The capricious road network in the game is very densely occupied by trees, bushes, and other natural obsticles that offer cover for evil monsters.
-
-### Time Stands Still
 * http://www.deviantart.com/art/Time-stands-still-513001784
-
-This sort of backdrop would be really great for some cold winter type of levels maybe in the mountains or something. Frozen skeletons attacking the player in the middle of the snow-covered woods really has a distinc feel to it.
-
-### Fade to Grey
 * http://erynlasgalenphotoart.deviantart.com/art/Fade-to-grey-496936822
-
-### Light In The Forest
 * http://valiunic.deviantart.com/art/Light-In-The-Forest-367585497
-
-### Foggy Woods III
 * http://valiunic.deviantart.com/art/Foggy-Woods-III-273490079
-
-### Mystical Forest
-### Way through the fog
 * http://valiunic.deviantart.com/art/Way-through-the-fog-330051085
-
-If the game could have a railroad, that would be excellent.
-
-The game needs a lot of different types of forests. Foggy, bright, dark, murky, ordgerly, snowy, and gloomy.
