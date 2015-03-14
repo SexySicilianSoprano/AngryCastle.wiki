@@ -10,38 +10,6 @@ If you answers to any of the questions on the Wiki make them full sentences. No 
 * MadCrash
 * Mad Spirit
 
-## Setting
-A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
-
-* NOTE(juha): Some peaceful/wonderful-sounding place that is really corrupted. The contrast gives it weight.
-
-The game is set in a fantasy world inspired by middle and eastern european cultures, history, lore and folkstories. It's a grim and dark world, filled with beasts, monsters and clearly not enough daylight. There are some calamities like monster infestations and whatnot that don't exist in our world.
-
-Game has two types of NPCs: Hostile and Friendly. Hostile being the enemies that try to kill the progatonist and Friendly being either background NPCs, like villagers that run around or tell the protagonist to do something, or shopkeepers that sell you items to aid you in your quest.
-
-The game features items and weapons that are fantasy-based in nature but believable. Nothing overwhelmingly pompous, overpowered, too much out of place or just overly retarded. The world is kind of dark and murky, the village is poor and should look that too. The protagonist is a traveler and an expert at monster hunting, also old, his design is rugged, burdened and battleworn. The protagonist's weapons look used and worn, his main weapon is a large blade that might not be practical in real world or in the hands of a normal man.
-
-* Q(juha): What sort of items would make the game world feel deeper?
-* Q(juha): What sort of NPC's should the game have?
-* Q(juha): How did the main character start as a monster hunter?
-* Q(juha): Why does the main character want to go for the source of this evil? Why does he care?
-* Q(juha): How endless is the wave of monsters, really? Is there a limit to them (the amount of graves)?
-* Q(juha): What little details could make the world feel more grim?
-* Q(juha): How do you convey to the player that the world is a dangerous place to normal people without using words or doing cutscenes?
-* Q(juha): What things the player should know about the world to get the player more invested?
-* Q(juha): What are the kind of things that normally in a game make the world feel more deep?
-* Q(juha): Does the player really need magic or would he rather be more suspicious of it?
-* Q(juha): Who was the madman?
-* A(joona): He is certainly NOT hero's lost brother. Too much of a cliche.
-* Q(juha): How does a dead man absorb souls? What is involved?
-* Q(juha): Does the spirit have a motivation of some sort or is it just chaos?
-* Q(juha): What sort of inanimate objects does the insanity corrupt and how?
-* Q(juha): How do the living change?
-* Q(juha): Are there degrees of insanity that things can have?
-* Q(juha): What kind of village is Lumbroff? What's the economy there etc.?
-* Q(juha): What are the surroundings like?
-* Q(juha): Does the environment has something to do with what kind of monsters exist there?
-
 ## Story Summary
 
 Maddened soul of a long-dead madman manages to, by chance, manifest itself by absorbing other weaker souls and energies, becoming a Spirit of Insanity. In it's pure madness and insanity, it cannot control itself and releases majority of it's chaotic energies, spreading it across the region, reanimating the dead, corrupting living things and some inanimate objects at random, creating monstrosities that attack and destroy everything and everyone indiscriminately. The Spirit of Insanity itself still maintains a huge amount of power and keeps sucking in more souls and energies. Unless left unchecked, it could end up engulfing everything, destroying the world as we know it. No normal men can get close enough though, the deed needs a real hero, a professional.
