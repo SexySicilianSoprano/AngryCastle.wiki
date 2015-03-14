@@ -1,7 +1,3 @@
-## Map
-![](http://n4keju00.studyingroom.net/angrycastle/map.jpg)
-
-## Setting
 A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 
 * NOTE(juha): Some peaceful/wonderful-sounding place that is really corrupted. The contrast gives it weight.
@@ -32,6 +28,9 @@ The game features items and weapons that are fantasy-based in nature but believa
 * Q(juha): What kind of village is Lumbroff? What's the economy there etc.?
 * Q(juha): What are the surroundings like?
 * Q(juha): Does the environment has something to do with what kind of monsters exist there?
+
+## Map
+![](http://n4keju00.studyingroom.net/angrycastle/map.jpg)
 
 ## Level References
 
