@@ -60,18 +60,24 @@ Subweapons are:
 3. Steel Darts = throws small darts to damage enemies in front of you. Reach is about third of the screen. Fast fire, fast travel, low cost, low effect.
 4. Improvised bomb = throws a bomb in arc, explodes upon contact with a blast radius. Medium fire, medium travel, high cost, high effect.
 
+Spells are found as scrolls, meaning that the player can use each spell once, so its use needs to be well-timed.
+
+Spells are: 
+
 * Q(juha): What is the weapon used?
 * Q(juha): Can the main weapon be switched?
-* Q(juha): What are the subweapons / spells?
 * Q(juha): What do the power-ups power up?
+Power-ups power up certain statistics. They can be in different forms, as potions and magical objects that your character "absorbs" to itself.
+Examples of power-up types:
 Jump height and drop down speed is doubled.
-The player flashes with light and that immobilizes monsters
+The player flashes with light and that immobilizes monsters close by.
 
-The old man is skillful with any possible weapon and subweapon there is.
+The old man is skillful with any possible weapon and subweapon there is, unless his sanity level isn't full. In that case, he deals less damage and projectiles are slower on subweapons that use projectiles.
 Subweapons are weapons that Main character doesn't have already and he finds them in various levels. Due to affection of spirit of insanity, he immediately knows how to use them. If his sanity level isn't full, his attacks do lower damage.
 Sanity level is among with the health and mana. It is fulfilled every time you visit a town or drink a sanity potion. Sanity affects moving speed, the clearness of view, damage output.
-Magic type 
-Enemies make sound when die, enemies do death animations, swing around when hit
+If your sanity level isn't full, spells you use against enemies have possibility of failing and dealing damage to yourself only.
+Magic types are following: Tar-magic (slows down) Atopic-magic (damage resistance is weakened) Bubble-magic (wound-damage)
+Enemies make sound when die, enemies do death animations. Get hitting, they react by swinging around/being pushed backwards.
 Good heavyhitting games would be Battletoads and Shovel Knight.
 * Q(juha): If the player uses magic, what kind of things would make it less corny?
 Power-ups such as health & mana potions and sub-weapons are droppable in every level and they can be found inside towns. They can also be bought inside towns shopkeeper or similar.
@@ -92,8 +98,8 @@ Powerups affect every weapon and subweapon.
 
 ## Enemies
 
-The game has a final boss and mini bosses.
-Monsters are not similar what the main character has encountered before. That is because they are formed by the spirit of Insanity and the MC hasn't met this spirit of insanity before.
+The game has a tutorial boss, an endgame boss, and a diamond spirit who needs to be dealt with in order to achieve the last upgrade for your weapon. The diamond spirit is encountered just before the last boss battle. There are also mini-bosses in some levels.
+Monsters are not similar what the main character has encountered before. That is because they are formed by the spirit of Insanity and the main character hasn't met this spirit of insanity before.
 Spirit of insanity awakens the dead and wild-life creatures evolve into monsters by it
 * Enemies:
 * Skeleton
@@ -101,16 +107,21 @@ Spirit of insanity awakens the dead and wild-life creatures evolve into monsters
 * Vampire
 * Flying Skulls
 * Mimics (Instakills player, disguises as a treasure chest)
-* 
+* Ravens
+* Bats
+* Human-sized bats
+* Abominations (Many creatures smelt into one creature)
 
 Spirit of Insanity engulfs living creatures' souls and turns them into corrupted dead creatures and monsters. That gives it more strength. The more days the player takes to complete the game the harder the spirit of insanity becomes to beat.
 Spirit of Insanity commands enemies to fight against the main character. Since without the spirit of insanity they wouldn't even exist (applies to all enemies).
 Monsters
-* Q(juha): How could the skeletons be made more creepy and less corny?
-* Q(juha): All games have the same mobs, how can we make them have more of an impact?
-* Q(juha): Since the game has a lot of forests, what are all the monsters that forests generally can hold?
+Some skeletons come in formations -> Elite Skeletons that attack only in formation and move in packs only. In order to make skeletons look more frightening, they have scraps of clothes on them and look more human.
+Nighttime and daytime have different enemies, for example bats at night and ravens at day. Forests hold beasts and creatures that could harm or cause frightfulness among humans. There isn't any small birds that attack the player.
 * Q(juha): What can make an enemy that has one or two hitpoints challenging?
-* Q(juha): Besides melee combat, how do the enemies fight the player?
+Enemy has movement patterns to give more challenge to hit them.
+The placement of enemies in level environment can give certain challenge. For example, in order to progress in level ,you need to enter a small space with an enemy that circles in it. You have to make your move in the right moment, otherwise enemy walks into you and you take damage.
+Besides melee combat, enemies can shoot projectiles, in example flying skulls shoot fireballs.
+When you touch or land on an enemy, you will take damage.
 * NOTE(joona): Here's a good looking enemy: http://i0.wp.com/pulptastic.com/wp-content/uploads/2015/02/popcorn.jpg?resize=465%2C474
 
 ## Production
