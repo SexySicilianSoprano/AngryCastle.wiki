@@ -123,6 +123,7 @@ When you touch or land on an enemy, you will take damage.
 ## Production
 
 * Q(juha): What is the minimum that needs to be done for the game to be ready for release?
+
 * Q(juha): What are similar games in this genre?
 * Q(juha): What could be done better in this game that has been done in those games?
 * Q(juha): If you saw this game on Steam, what would make you buy it?
