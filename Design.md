@@ -1,5 +1,5 @@
 ## IMPORTANT
-If you answers to any of the questions on the Wiki make them full sentences. No one or two word answers. The questions themselves will be removed after there's a acceptable answer so the subject matter must be conveyed through the answer, as well.
+If you answers to any of the questions on the Wiki make them full sentences. No one or two word answers. The questions themselves will be removed after there's a acceptable answer so the subject matter must be conveyed through the answer, as well. Every town has a strip club.
 
 ## List of name suggestions
 * Swords at Dusk
@@ -47,7 +47,6 @@ Straightforward, one weapon, couple of subweapons / spells and some power-ups to
 
 Walking / running is not too slow or not too fast to annoyance. Jumping trajectory can be changed in the middle of flight.
 
-* Q(juha): Can the player hide from the enemies?
 * Q(juha): How can the movement convey that the character is a gruff old warrior?
 * Q(juha): Can the player swim?
 * Q(juha): What are important things to consider when designing jumping for the player?
@@ -61,12 +60,10 @@ Subweapons are:
 4. Improvised bomb = throws a bomb in arc, explodes upon contact with a blast radius. Medium fire, medium travel, high cost, high effect.
 
 Spells are found as scrolls, meaning that the player can use each spell once, so its use needs to be well-timed.
-
-Spells are: 
-
-* Q(juha): What is the weapon used?
-* Q(juha): Can the main weapon be switched?
-* Q(juha): What do the power-ups power up?
+^
+|
+Spellmaking system?
+The main weapon can be upgraded but you will always carry it with you. There is only one mainweapon and other weapons are counted as subweapons.
 Power-ups power up certain statistics. They can be in different forms, as potions and magical objects that your character "absorbs" to itself.
 Examples of power-up types:
 Jump height and drop down speed is doubled.
@@ -79,7 +76,7 @@ If your sanity level isn't full, spells you use against enemies have possibility
 Magic types are following: Tar-magic (slows down) Atopic-magic (damage resistance is weakened) Bubble-magic (wound-damage)
 Enemies make sound when die, enemies do death animations. Get hitting, they react by swinging around/being pushed backwards.
 Good heavyhitting games would be Battletoads and Shovel Knight.
-* Q(juha): If the player uses magic, what kind of things would make it less corny?
+Spellmaking: (Crafting system) By collecting certain items dropped by enemies and found on levels or buying from shops, such as plants, you can make spells by yourself. One of them can be used at time. By sleeping in tavern, the power of spell activates.
 Power-ups such as health & mana potions and sub-weapons are droppable in every level and they can be found inside towns. They can also be bought inside towns shopkeeper or similar.
 Power-ups are subweapons, potions that increase your health, sanity, mana and damage. A shield that absords all the damage coming to player but lasts only a short while (like a star in super mario).
 Power-ups can be made more interesting by randomizing their coming. Power-ups can used simultaneously and similar forms of power-ups stack.
@@ -87,14 +84,13 @@ Powerups affect every weapon and subweapon.
 
 ## Mechanics
 
-* Q(juha): Is there a save system in the game?
-* Q(juha): What kind of things protect from insanity?
-* Q(juha): Can the insanity take over the player somehow?
-* Q(juha): Does the player have map or are there just signposts along the way?
-* Q(juha): Is there a password-system?
-* Q(juha): Has the insanity done everything in the game already or is it still a threat?
-* Q(juha): Is the insanity spreading if the player does something wrong?
-* Q(juha): Are there things in the world that the player can interact with?
+There are a certain places where to save your game, ie. in the first village you can save your game after the first battle by interacting with the save-statue. There is no auto-save option.
+Drinking sanity potions and visiting towns refills your sanity.
+If sanity drops to 0, player will go insane and die with death animation that implies him going crazy.
+Player can use worldmap at all times but areas need to be explored in order to see it in the worldmap. Worldmap is fogged in the beginning.
+The insanity is only beginning. As the player progresses in the game, so will insanity.
+Insanity spreads when time goes by. If player dies and respawns, insanity will progress as normal. The more you die, the more insanity is ahead of you.
+Player interacts with save statues to save the game, random villagers give random comments and potentially hints of what should be done. Player interacts with shopkeeper to buy or sell items such as power-ups and spells. Player interacts with quest items. In example player needs to find certain objects in order to get certain places.
 
 ## Enemies
 
@@ -117,11 +113,11 @@ Spirit of Insanity commands enemies to fight against the main character. Since w
 Monsters
 Some skeletons come in formations -> Elite Skeletons that attack only in formation and move in packs only. In order to make skeletons look more frightening, they have scraps of clothes on them and look more human.
 Nighttime and daytime have different enemies, for example bats at night and ravens at day. Forests hold beasts and creatures that could harm or cause frightfulness among humans. There isn't any small birds that attack the player.
-* Q(juha): What can make an enemy that has one or two hitpoints challenging?
 Enemy has movement patterns to give more challenge to hit them.
 The placement of enemies in level environment can give certain challenge. For example, in order to progress in level ,you need to enter a small space with an enemy that circles in it. You have to make your move in the right moment, otherwise enemy walks into you and you take damage.
 Besides melee combat, enemies can shoot projectiles, in example flying skulls shoot fireballs.
 When you touch or land on an enemy, you will take damage.
+
 * NOTE(joona): Here's a good looking enemy: http://i0.wp.com/pulptastic.com/wp-content/uploads/2015/02/popcorn.jpg?resize=465%2C474
 
 ## Production
