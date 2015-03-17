@@ -48,7 +48,6 @@ Straightforward, one weapon, couple of subweapons / spells and some power-ups to
 Walking / running is not too slow or not too fast to annoyance. Jumping trajectory can be changed in the middle of flight.
 
 * Q(juha): Can the player hide from the enemies?
-* Q(juha): Can the player climb walls?
 * Q(juha): How can the movement convey that the character is a gruff old warrior?
 * Q(juha): Can the player swim?
 * Q(juha): What are important things to consider when designing jumping for the player?
@@ -65,18 +64,20 @@ Subweapons are:
 * Q(juha): Can the main weapon be switched?
 * Q(juha): What are the subweapons / spells?
 * Q(juha): What do the power-ups power up?
-* Q(juha): Is the old man skillful with any weapon or mainly the one he already has?
-* Q(juha): Where did he get the subweapons?
-* Q(juha): Could the obvious magic be removed somehow in favor of a more subtle flavor of magic?
-* Q(juha): How could a brute force gameplay be made more fun?
-* Q(juha): What games do heavy hitting well and why?
-* Q(juha): Could the subweapons all be made melee-attacks instead of magic?
+Jump height and drop down speed is doubled.
+The player flashes with light and that immobilizes monsters
+
+The old man is skillful with any possible weapon and subweapon there is.
+Subweapons are weapons that Main character doesn't have already and he finds them in various levels. Due to affection of spirit of insanity, he immediately knows how to use them. If his sanity level isn't full, his attacks do lower damage.
+Sanity level is among with the health and mana. It is fulfilled every time you visit a town or drink a sanity potion. Sanity affects moving speed, the clearness of view, damage output.
+Magic type 
+Enemies make sound when die, enemies do death animations, swing around when hit
+Good heavyhitting games would be Battletoads and Shovel Knight.
 * Q(juha): If the player uses magic, what kind of things would make it less corny?
-* Q(juha): What kind of powerups are there?
-* Q(juha): Do the powerups give stats changes or something more mechanical?
-* Q(juha): How can mechanical powerups be made interesting but yet simplistic?
-* Q(juha): Can the powerups affect the sideweapons?
-* Q(juha): Can the powerups affect the monster behavior?
+Power-ups such as health & mana potions and sub-weapons are droppable in every level and they can be found inside towns. They can also be bought inside towns shopkeeper or similar.
+Power-ups are subweapons, potions that increase your health, sanity, mana and damage. A shield that absords all the damage coming to player but lasts only a short while (like a star in super mario).
+Power-ups can be made more interesting by randomizing their coming. Power-ups can used simultaneously and similar forms of power-ups stack.
+Powerups affect every weapon and subweapon.
 
 ## Mechanics
 
@@ -91,12 +92,20 @@ Subweapons are:
 
 ## Enemies
 
-* Q(juha): Does the game have bosses?
-* Q(juha): Are these monsters similar to what the main character has fought before?
-* Q(juha): What sort of monsters are there? Why?
-* Q(juha): How would the Spirit of Insanity engulf the whole world? Does something make it grow?
-* Q(juha): Do the monsters fight against their own will?
-* Q(juha): Are the monsters all weird and new or something from the folklores? If the latter, how would that work?
+The game has a final boss and mini bosses.
+Monsters are not similar what the main character has encountered before. That is because they are formed by the spirit of Insanity and the MC hasn't met this spirit of insanity before.
+Spirit of insanity awakens the dead and wild-life creatures evolve into monsters by it
+* Enemies:
+* Skeleton
+* Werewolf
+* Vampire
+* Flying Skulls
+* Mimics (Instakills player, disguises as a treasure chest)
+* 
+
+Spirit of Insanity engulfs living creatures' souls and turns them into corrupted dead creatures and monsters. That gives it more strength. The more days the player takes to complete the game the harder the spirit of insanity becomes to beat.
+Spirit of Insanity commands enemies to fight against the main character. Since without the spirit of insanity they wouldn't even exist (applies to all enemies).
+Monsters
 * Q(juha): How could the skeletons be made more creepy and less corny?
 * Q(juha): All games have the same mobs, how can we make them have more of an impact?
 * Q(juha): Since the game has a lot of forests, what are all the monsters that forests generally can hold?
