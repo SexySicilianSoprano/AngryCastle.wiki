@@ -2,6 +2,8 @@ A Castlevania-like sidescrolling platformer set in a cold and dark atmosphere
 
 * NOTE(juha): Some peaceful/wonderful-sounding place that is really corrupted. The contrast gives it weight.
 
+* NOTE(juha): Since we have so many forest levels one of the levels could feature a mill and another one maybe a harvesting site.
+
 The game is set in a fantasy world inspired by middle and eastern european cultures, history, lore and folkstories. It's a grim and dark world, filled with beasts, monsters and clearly not enough daylight. There are some calamities like monster infestations and whatnot that don't exist in our world.
 
 Game has two types of NPCs: Hostile and Friendly. Hostile being the enemies that try to kill the progatonist and Friendly being either background NPCs, like villagers that run around or tell the protagonist to do something, or shopkeepers that sell you items to aid you in your quest.
