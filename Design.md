@@ -2,6 +2,7 @@
 If you answers to any of the questions on the Wiki make them full sentences. No one or two word answers. The questions themselves will be removed after there's a acceptable answer so the subject matter must be conveyed through the answer, as well. Every town has a strip club.
 
 ## List of name suggestions
+* Spirit of Insanity
 * Swords at Dusk
 * NightTime Raiders/Mayhem/...
 * Bonefire Night :+1: 
