@@ -63,9 +63,9 @@ Subweapons are:
 5. 
 
 Spells are found as scrolls, meaning that the player can use each spell once, so its use needs to be well-timed.
-^
-* Q (Karl): What the heck is this? 
-|
+
+* Q (Karl): What the heck is this?
+
 Spellmaking system?
 The main weapon can be upgraded but you will always carry it with you. There is only one mainweapon and other weapons are counted as subweapons.
 Power-ups power up certain statistics. They can be in different forms, as potions and magical objects that your character "absorbs" to itself.
