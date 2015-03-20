@@ -43,6 +43,7 @@ Inventory consumables include:
 The main weapon can be upgraded as the story goes on. The player can search for a rare item and bring it to a master blacksmith or a priest. Upgraded weapons deal more damage and give a special effect.
 
 Upgrades go as following:
+
 1. Purified Steel Ingot = bring it to village blacksmith. Special effect: gives attacks a longer reach.
 2. Banesteel Ingot = bring it to master blacksmith. Special effect: gives attacks a push-back effect.
 3. Purelight Pearl =  bring it to the bishop. Special effect: attack speed rises
