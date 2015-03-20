@@ -12,14 +12,13 @@ Subweapons are:
 3. Steel Darts = throws small darts to damage enemies in front of you. Reach is about third of the screen. Fast fire, fast travel, low cost, low effect.
 4. Improvised bomb = throws a bomb in arc, explodes upon contact with a blast radius. Medium fire, medium travel, high cost, high effect.
 
-- Sanity level and mutation -
-
+## Sanity level and mutation
 Sanity level is among with the health and mana. It is fulfilled every time you visit a town or drink a sanity potion. Lower sanity levels have minor effects, but when it reaches zero, the protagonist will start mutating. During the mutation, the player has about 10 seconds to reach a functioning shrine so he can get back to normal and survive, otherwise the protagonist will join the enemy's ranks and game will be over. During the mutation the protagonist moves a little faster, deals heavier damage with basic attacks and have bigger push-back effects, but won't be able to use any subweapons or spells.
 
-- Shrines -
+## Shrines
 Shrines are little holy fountains scattered across the land. They can be used once per area visit, can be used to replenish health/mana/sanity or all of them a little. Once you use a shrine once per area visit, you won't be able to use the same shrine to revert mutation
 
-- Power-Ups and consumables -
+## Power-Ups and consumables
 
 Consumables are split in two categories: pick-up consumables and inventory consumables.
 
@@ -27,13 +26,15 @@ Pick-up consumables such as food, water and herbs are dropped randomly by enemie
 
 Inventory consumables can be bought and carried by the player and are usable whenever, where-ever. They don't drop in the level sections or if do, very rarely do so. They cost a bit and amounts carrier are restricted to 10.
 
-Pick-up consumables include
+Pick-up consumables include:
+
 1. Food = restores a little health
 2. Water = restores a little mana
 3. Handful of herbs = restores a bit of health and mana over time
 4. Stray bottle of booze = rare, restores a little sanity.
 
-Inventory consumables include
+Inventory consumables include:
+
 1. Health potion = restores health moderately
 2. Mana potion = restores mana moderately
 3. Replenish potion = restores health and mana moderately over time
