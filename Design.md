@@ -17,7 +17,7 @@ Maddened soul of a long-dead madman manages to, by chance, manifest itself by ab
 
 Luckily, there happens to be one. Passing by a nearby village of Lumbroff, there's an old man in a coat. Little is known about this guy, except he frightens the villagers. He's in his 50's and has spent a lifetime hunting monsters. When the village is attacked, the old man draws his weapons, fights back the monsters and successfully defends the village. As he learns the cause of this attack, he decides to go for the source. It's simple to get there: just follow the path where the endless waves of monsters come from. Simple, not easy.
 
-Story is liner, navigation is unlinear.
+Story is linear, navigation is unlinear.
 
 * Story Elements and/or possibly features
 * NOTE(joona): The maddened soul of long-dead madman is awaken by a foolhardy member of small dead-worshiping cult. Almost all the cult's members are killed when the Maddened Soul becomes the Spirit of Insanity, absorbing their energies. The only survivor is the soul itself, and this certain foolhardy member. The hero meets this foolhardy member at a tavern or someplace and finds out that he has gone either insane and quiet or bragging and loud about how he managed to wake up a big bad demon.
@@ -46,7 +46,8 @@ Story is liner, navigation is unlinear.
 ## Combat & Movement
 Straightforward, one weapon, couple of subweapons / spells and some power-ups to wreak havoc with. Attacks only hit in the direction player is currently facing. Subweapons may have an arc, longer range or other special mechanic.
 
-Walking / running is not too slow or not too fast to annoyance. Jumping trajectory can be changed in the middle of flight.
+Walking / running is not too slow or not too fast to annoyance. Jumping trajectory can be changed in the middle of flight. The protagonist's gear is heavy and waters are muddy / filled with beasts, so there wont be swimming.
+
 
 * Q(juha): How can the movement convey that the character is a gruff old warrior?
 * Q(juha): Can the player swim?
@@ -55,13 +56,15 @@ Walking / running is not too slow or not too fast to annoyance. Jumping trajecto
 Basic attack hits in a fixed spot in the direction player is facing. Main weapon is a large bladed, glaive-like, one-handed weapon. The hero also sports a shield he uses to block attacks and projectiles. He's got 4 subweapons. Subweapons work similarly to classic Castlevanias, one can be equipped at a time and will be lost upon picking up another one. Enemies and destroyed objects drop them along other things like health potions, mana potions (currency to use subweapons) and valuables that give points or special effects.
 Subweapons are:
 
-1. Fireball Volley = sends out an arc of fireballs to damage enemies. Medium fire, medium travel, medium cost and medium effect
+1. Booze and Torch = blows a cone of fire in the facing direction, damaging all enemies in a rather short but
 2. Windslice = sends a slice of wind that obliterates enemies in a straight line. Through enemies until stops at the end of the screen. Slow fire, fast travel, high cost and high effect
 3. Steel Darts = throws small darts to damage enemies in front of you. Reach is about third of the screen. Fast fire, fast travel, low cost, low effect.
 4. Improvised bomb = throws a bomb in arc, explodes upon contact with a blast radius. Medium fire, medium travel, high cost, high effect.
+5. 
 
 Spells are found as scrolls, meaning that the player can use each spell once, so its use needs to be well-timed.
 ^
+* Q (Karl): What the heck is this? 
 |
 Spellmaking system?
 The main weapon can be upgraded but you will always carry it with you. There is only one mainweapon and other weapons are counted as subweapons.
@@ -72,16 +75,20 @@ The player flashes with light and that immobilizes monsters close by.
 
 The old man is skillful with any possible weapon and subweapon there is, unless his sanity level isn't full. In that case, he deals less damage and projectiles are slower on subweapons that use projectiles.
 Subweapons are weapons that Main character doesn't have already and he finds them in various levels. Due to affection of spirit of insanity, he immediately knows how to use them. If his sanity level isn't full, his attacks do lower damage.
+
 Sanity level is among with the health and mana. It is fulfilled every time you visit a town or drink a sanity potion. Sanity affects moving speed, the clearness of view, damage output.
 If your sanity level isn't full, spells you use against enemies have possibility of failing and dealing damage to yourself only.
-Magic types are following: Tar-magic (slows down) Atopic-magic (damage resistance is weakened) Bubble-magic (wound-damage)
-Enemies make sound when die, enemies do death animations. Get hitting, they react by swinging around/being pushed backwards.
+
+Magic types are following: Tar-magic (slows down) Atopic-magic (damage resistance is weakened) Bubble-magic (wound-damage).
+
+Enemies make sound when die, enemies do death animations. When they Get hit, they react by swinging around/being pushed backwards.
+
 Good heavyhitting games would be Battletoads and Shovel Knight.
 Spellmaking: (Crafting system) By collecting certain items dropped by enemies and found on levels or buying from shops, such as plants, you can make spells by yourself. One of them can be used at time. By sleeping in tavern, the power of spell activates.
+
 Power-ups such as health & mana potions and sub-weapons are droppable in every level and they can be found inside towns. They can also be bought inside towns shopkeeper or similar.
 Power-ups are subweapons, potions that increase your health, sanity, mana and damage. A shield that absords all the damage coming to player but lasts only a short while (like a star in super mario).
-Power-ups can be made more interesting by randomizing their coming. Power-ups can used simultaneously and similar forms of power-ups stack.
-Powerups affect every weapon and subweapon.
+Power-ups can be made more interesting by randomizing their coming. Power-ups can used simultaneously and similar forms of power-ups stack. Powerups affect every weapon and subweapon.
 
 ## Mechanics
 
@@ -102,8 +109,11 @@ Spirit of insanity awakens the dead and wild-life creatures evolve into monsters
 * Skeleton
 * Werewolf
 * Vampire
+* Banshees
+* Wailing spectres
+* Ghosts
 * Flying Skulls
-* Mimics (Instakills player, disguises as a treasure chest)
+* Mimics (Hard to shrug off, disguises as a treasure chests and young maidens. Will manage to kill an unsuspecting player in few hits)
 * Ravens
 * Bats
 * Human-sized bats
@@ -112,9 +122,12 @@ Spirit of insanity awakens the dead and wild-life creatures evolve into monsters
 Spirit of Insanity engulfs living creatures' souls and turns them into corrupted dead creatures and monsters. That gives it more strength. The more days the player takes to complete the game the harder the spirit of insanity becomes to beat.
 Spirit of Insanity commands enemies to fight against the main character. Since without the spirit of insanity they wouldn't even exist (applies to all enemies).
 Monsters
-Some skeletons come in formations -> Elite Skeletons that attack only in formation and move in packs only. In order to make skeletons look more frightening, they have scraps of clothes on them and look more human.
+
+Some skeletons come in formations -> Elite Skeletons that attack only in formation and move in packs only. In order to make skeletons look more frightening, they have scraps of clothes on them and look more human. They still possess a lingering fragment of a soul, thus still have a hint of rationality to not hunt alone.
+
 Nighttime and daytime have different enemies, for example bats at night and ravens at day. Forests hold beasts and creatures that could harm or cause frightfulness among humans. There isn't any small birds that attack the player.
 Enemy has movement patterns to give more challenge to hit them.
+
 The placement of enemies in level environment can give certain challenge. For example, in order to progress in level ,you need to enter a small space with an enemy that circles in it. You have to make your move in the right moment, otherwise enemy walks into you and you take damage.
 Besides melee combat, enemies can shoot projectiles, in example flying skulls shoot fireballs.
 When you touch or land on an enemy, you will take damage.
@@ -122,6 +135,12 @@ When you touch or land on an enemy, you will take damage.
 * NOTE(joona): Here's a good looking enemy: http://i0.wp.com/pulptastic.com/wp-content/uploads/2015/02/popcorn.jpg?resize=465%2C474
 
 ## Production
+
+For the game to be ready for any sort of release, the story and levels need to be ready and be playable without any major problems and too many minor problems, regardless if there are any enemies or not. The control must be in a functioning level, subweapons and spells must work somehow, no existing boss should be undefeatable. The program itself should be stable in normal gameplay.
+
+The motto is "quality over quantity". It doesn't necessarily need to be able to wrestle in the same league as the genre's big-shots, such as the Megaman series, Shovel Knight, Cave Story and so on, but it should aspire to bring in new flavor to the genre in general. The main inspirant of this game is the Castlevania-series and it should be visible from the look of this game, while still being an individual and not a carbon copy of Castlevania.
+
+In order for the game to be successful, it needs to do something new or unexpected and do it well. Plenty of other games emphasis on RPG-elements, fluency of controls and pretty visuals. While we're all in for all that goodness, we want to deliver an unique and unforgettable experience. We want this game to intrigue people so that they're willing to spend 5-10 euros on Steam to get it. For that possibility we need to create an interesting visual style, forget nonsense and represent the game as it is.
 
 * Q(juha): What is the minimum that needs to be done for the game to be ready for release?
 
