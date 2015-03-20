@@ -26,6 +26,10 @@ Story is linear, navigation is unlinear.
 
 * The protagonist of this story protects a village, one he's currently staying at, under attack by mutants and corrupted beasts then proceeds to find the source simply because he knows he's the man who's got the stones and skills to do it. In the midst of his journey he comes to realize that the evil grows indefinitely, so it must be destroyed or it could mean the end of this world as they know it.
 
+The plot will be delivered via small amounts of text and hints when speaking to NPCs, by events like finding town, that used to be fine, completely decimated. The story goes on while the player explores certain places in certain order. This triggers different events in the story and a new one will be available for exploration. The player should face tight situations, be under attack, need to find an item or a path to a place of interest and should always have a little clue available of what's going on.
+
+While the game mechanics emphasis on combat and exploring, there are times when the player isn't facing any resistance, just to get a break. For example at the beginning of a level there's not an enemy wave greeting the player, there could be little a "oasis" in the middle of most levels where you can take a breather, heal or buy items. Most of the time outside cities the player will face at least some resistance, so there's no time to
+
 * Q(juha): How can the game story be conveyed to the player without text?
 * Q(juha): How is the game paced?
 * Q(juha): What things need to happen to the player in the game?
@@ -76,14 +80,12 @@ The player flashes with light and that immobilizes monsters close by.
 The old man is skillful with any possible weapon and subweapon there is, unless his sanity level isn't full. In that case, he deals less damage and projectiles are slower on subweapons that use projectiles.
 Subweapons are weapons that Main character doesn't have already and he finds them in various levels. Due to affection of spirit of insanity, he immediately knows how to use them. If his sanity level isn't full, his attacks do lower damage.
 
-Sanity level is among with the health and mana. It is fulfilled every time you visit a town or drink a sanity potion. Sanity affects moving speed, the clearness of view, damage output.
-If your sanity level isn't full, spells you use against enemies have possibility of failing and dealing damage to yourself only.
+- Sanity level and mutation -
+Sanity level is among with the health and mana. It is fulfilled every time you visit a town or drink a sanity potion. Lower sanity levels have minor effects, but when it reaches zero, the protagonist will start mutating. During the mutation, the player has about 10 seconds to reach a functioning shrine so he can get back to normal and survive, otherwise the protagonist will join the enemy's ranks and game will be over. During the mutation the protagonist moves a little faster, deals heavier damage with basic attacks and have bigger push-back effects, but won't be able to use any subweapons or spells.
 
-Magic types are following: Tar-magic (slows down) Atopic-magic (damage resistance is weakened) Bubble-magic (wound-damage).
+- Shrines -
+Shrines are little holy fountains scattered across the land. They can be used once per area visit, can be used to replenish health/mana/sanity or all of them a little. Once you use a shrine once per area visit, you won't be able to use the same shrine to revert mutation
 
-Enemies make sound when die, enemies do death animations. When they Get hit, they react by swinging around/being pushed backwards.
-
-Good heavyhitting games would be Battletoads and Shovel Knight.
 Spellmaking: (Crafting system) By collecting certain items dropped by enemies and found on levels or buying from shops, such as plants, you can make spells by yourself. One of them can be used at time. By sleeping in tavern, the power of spell activates.
 
 Power-ups such as health & mana potions and sub-weapons are droppable in every level and they can be found inside towns. They can also be bought inside towns shopkeeper or similar.
