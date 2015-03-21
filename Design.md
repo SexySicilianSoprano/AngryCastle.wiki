@@ -36,5 +36,3 @@ In order for the game to be successful, it needs to do something new or unexpect
 * Q(juha): What games have a similar art styles to this game (not necessarily 8-bit)?
 * Q(juha): What sort of art style should be avoided?
 * Q(juha): What are the most important details that need to be included to the art of the game?
-
-* NOTE(juha): Bunch of text moved to a temp page because it was in Finnish.
