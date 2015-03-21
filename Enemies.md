@@ -1,6 +1,12 @@
 The game has a tutorial boss, an endgame boss, and a diamond spirit who needs to be dealt with in order to achieve the last upgrade for your weapon. The diamond spirit is encountered just before the last boss battle. There are also mini-bosses in some levels.
+
+* Q(juha): What is the diamond spirit and what's its history?
+
 Monsters are not similar what the main character has encountered before. That is because they are formed by the spirit of Insanity and the main character hasn't met this spirit of insanity before.
-Spirit of insanity awakens the dead and wild-life creatures evolve into monsters by it
+
+* Q(juha): What kind of monsters has the main character then fought before if not skeletons, werewolf, vampires, etc.?
+
+Spirit of insanity awakens the dead and wild-life creatures evolve into monsters by it.
 
 * Skeleton
 * Werewolf
@@ -17,6 +23,10 @@ Spirit of insanity awakens the dead and wild-life creatures evolve into monsters
 * Mutated and insane/strange versions of all above
 
 Spirit of Insanity engulfs living creatures' souls and turns them into corrupted dead creatures and monsters. That gives it more strength. The more days the player takes to complete the game the harder the spirit of insanity becomes to beat.
+
+* Q(juha): How will the spirit of insanity be more difficult to beat?
+* Q(juha): Usually if players are told in games that they need to hurry, it actually doesn't matter at all. How is the player informed that the final boss will be harder to beat if they wait around?
+
 Spirit of Insanity commands enemies to fight against the main character. Since without the spirit of insanity they wouldn't even exist (applies to all enemies).
 
 ## Monsters
