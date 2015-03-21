@@ -7,10 +7,10 @@ Walking / running is not too slow or not too fast to annoyance. Jumping trajecto
 Basic attack hits in a fixed spot in the direction player is facing. There's a single weapon that is a large bladed one-handed weapon. The hero also sports a shield he uses to block attacks and projectiles. He's got 4 subweapons. Subweapons work similarly to classic Castlevanias, one can be equipped at a time and will be lost upon picking up another one. Enemies and destroyed objects drop them along other things like health potions, mana potions (currency to use subweapons) and valuables that give points or special effects.
 Subweapons are:
 
-1. Booze and Torch = blows a cone of fire in the facing direction, damaging all enemies in a rather short but
-2. Windslice = sends a slice of wind that obliterates enemies in a straight line. Through enemies until stops at the end of the screen. Slow fire, fast travel, high cost and high effect
-3. Steel Darts = throws small darts to damage enemies in front of you. Reach is about third of the screen. Fast fire, fast travel, low cost, low effect.
-4. Improvised bomb = throws a bomb in arc, explodes upon contact with a blast radius. Medium fire, medium travel, high cost, high effect.
+1. **Booze and Torch** = blows a cone of fire in the facing direction, damaging all enemies in a rather short but
+2. **Windslice** = sends a slice of wind that obliterates enemies in a straight line. Through enemies until stops at the end of the screen. Slow fire, fast travel, high cost and high effect
+3. **Steel Darts** = throws small darts to damage enemies in front of you. Reach is about third of the screen. Fast fire, fast travel, low cost, low effect.
+4. **Improvised bomb** = throws a bomb in arc, explodes upon contact with a blast radius. Medium fire, medium travel, high cost, high effect.
 
 ## Sanity level and mutation
 Sanity level is among with the health and mana. It is fulfilled every time you visit a town or drink a sanity potion. Lower sanity levels have minor effects, but when it reaches zero, the protagonist will start mutating. During the mutation, the player has about 10 seconds to reach a functioning shrine so he can get back to normal and survive, otherwise the protagonist will join the enemy's ranks and game will be over. During the mutation the protagonist moves a little faster, deals heavier damage with basic attacks and have bigger push-back effects, but won't be able to use any subweapons or spells.
