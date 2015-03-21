@@ -4,8 +4,9 @@ Walking / running is not too slow or not too fast to annoyance. Jumping trajecto
 
 * Q(juha): What are important things to consider when designing jumping for the player?
 
-Basic attack hits in a fixed spot in the direction player is facing. There's a single weapon that is a large bladed one-handed weapon. The hero also sports a shield he uses to block attacks and projectiles. He's got 4 subweapons. Subweapons work similarly to classic Castlevanias, one can be equipped at a time and will be lost upon picking up another one. Enemies and destroyed objects drop them along other things like health potions, mana potions (currency to use subweapons) and valuables that give points or special effects.
-Subweapons are:
+Basic attack hits in a fixed spot in the direction player is facing. There's a single weapon that is a large bladed one-handed weapon. The hero also sports a shield he uses to block attacks and projectiles. He's got four subweapons. Subweapons work similarly to classic Castlevanias, one can be equipped at a time and will be lost upon picking up another one. Enemies and destroyed objects drop them along other things like health potions, mana potions (currency to use subweapons) and valuables that give points or special effects.
+
+The subweapons are:
 
 1. **Booze and Torch** = blows a cone of fire in the facing direction, damaging all enemies in a rather short but
 2. **Windslice** = sends a slice of wind that obliterates enemies in a straight line. Through enemies until stops at the end of the screen. Slow fire, fast travel, high cost and high effect
@@ -15,8 +16,13 @@ Subweapons are:
 ## Sanity level and mutation
 Sanity level is among with the health and mana. It is fulfilled every time you visit a town or drink a sanity potion. Lower sanity levels have minor effects, but when it reaches zero, the protagonist will start mutating. During the mutation, the player has about 10 seconds to reach a functioning shrine so he can get back to normal and survive, otherwise the protagonist will join the enemy's ranks and game will be over. During the mutation the protagonist moves a little faster, deals heavier damage with basic attacks and have bigger push-back effects, but won't be able to use any subweapons or spells.
 
+* Q(juha): Does the player have to do something specific in towns in order to replenish their sanity?
+* Q(juha): Sanity is usually thought as being grounded to reality. What sort of things could bring the player back to reality?
+
 ## Shrines
 Shrines are little holy fountains scattered across the land. They can be used once per area visit, can be used to replenish health/mana/sanity or all of them a little. Once you use a shrine once per area visit, you won't be able to use the same shrine to revert mutation
+
+* Q(juha): How many shrines are there in the game?
 
 ## Power-Ups and consumables
 
@@ -32,6 +38,8 @@ Pick-up consumables include:
 2. Water = restores a little mana
 3. Handful of herbs = restores a bit of health and mana over time
 4. Stray bottle of booze = rare, restores a little sanity.
+
+* Q(juha): What sort of droprates are there specifically for consumables?
 
 Inventory consumables include:
 
