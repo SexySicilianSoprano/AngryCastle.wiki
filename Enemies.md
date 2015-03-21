@@ -18,7 +18,8 @@ Spirit of insanity awakens the dead and wild-life creatures evolve into monsters
 
 Spirit of Insanity engulfs living creatures' souls and turns them into corrupted dead creatures and monsters. That gives it more strength. The more days the player takes to complete the game the harder the spirit of insanity becomes to beat.
 Spirit of Insanity commands enemies to fight against the main character. Since without the spirit of insanity they wouldn't even exist (applies to all enemies).
-Monsters
+
+## Monsters
 
 Some skeletons come in formations -> Elite Skeletons that attack only in formation and move in packs only. In order to make skeletons look more frightening, they have scraps of clothes on them and look more human. They still possess a lingering fragment of a soul, thus still have a hint of rationality to not hunt alone.
 
