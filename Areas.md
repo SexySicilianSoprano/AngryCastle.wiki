@@ -1,0 +1,11 @@
+# Lumbroff
+
+A small village in the middle of nowhere. The people are poor but relatively happy. They harvest lumber and deliver it to cities. Their buildings are made out of forest materials such as wood, bark, twigs, leaves and so on. The village includes a small shop and a village blacksmith that's able to reforge heroes' weapons with simpler metals.
+
+# Filmoor Road
+
+Mostly a flatland, has grass, some trees, fields and small rivers. The sky is clear. Mountains and forest borders can be seen in the distance. A peaceful area, though during the Spirit of Insanity's influence some undead bandits, merchants and maddened beasts wreak a havoc there.
+
+# Mountain Shrine
+
+Long ago, a small shrine in the name of an ancient god had been erected at the base of a great mountain that borders two rival nations. The mountain is a sacred place and thus made forbidden to pass in the name of conquest. Only monks, priest and other men of faith travel the mountain to find their light. The shrine itself looks bit similar to traditional Shinto shrines in Japan. An old man of faith guards the shrine and tends to visitors and other holy men that wish to scale the mountain. The old man is but a humble-looking priest yet he is able to transfer energies from holy artifacts to armaments. The old man is the priest that upgrades player's weapon at some point of the game.
