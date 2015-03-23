@@ -1,6 +1,6 @@
 # Lumbroff
 
-A small village in the middle of nowhere. The people are poor but relatively happy. They harvest lumber and deliver it to cities. Their buildings are made out of forest materials such as wood, bark, twigs, leaves and so on. The village includes a small shop and a village blacksmith that's able to reforge heroes' weapons with simpler metals. The village borders Filmoor Road and Hammond Forest
+A small village in the middle of nowhere. The people are poor but relatively happy. They harvest lumber and deliver it to cities. Their buildings are made out of forest materials such as wood, bark, twigs, leaves and so on. The village includes a small shop and a village blacksmith that's able to reforge heroes' weapons with simpler metals. The village borders Filmoor Road and Hamond Forest
 
 # Hamond Forest
 
