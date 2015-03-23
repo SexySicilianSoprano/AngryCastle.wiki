@@ -16,8 +16,8 @@ Ravens
 
 ### Hamond Forest
 
-Skeletons and zombie - See above
-Ravens and bats - See above
+Skeletons and zombie - See above.
+Ravens and bats - See above.
 
 Mimic (maiden)
 * Description - A magical creature that takes the form of a sweet maiden that lures unsuspecting travelers close only to assault them for devouring.  
