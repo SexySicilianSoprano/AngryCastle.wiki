@@ -1,6 +1,10 @@
 # Lumbroff
 
-A small village in the middle of nowhere. The people are poor but relatively happy. They harvest lumber and deliver it to cities. Their buildings are made out of forest materials such as wood, bark, twigs, leaves and so on. The village includes a small shop and a village blacksmith that's able to reforge heroes' weapons with simpler metals.
+A small village in the middle of nowhere. The people are poor but relatively happy. They harvest lumber and deliver it to cities. Their buildings are made out of forest materials such as wood, bark, twigs, leaves and so on. The village includes a small shop and a village blacksmith that's able to reforge heroes' weapons with simpler metals. The village borders Filmoor Road and Hammond Forest
+
+# Hammond Forest
+
+A thick and a bit dark forest. Known to claim lives of unsuspecting travelers that are unfamiliar with the forest's tricks. Many beasts and magical beings inhabit the forest, on rare and unlucky occasions one can fall into a mimic's trap. Those who know how the forests inner workings can pass by and even live in the forest without bigger problems. The Spirit of Insanity's influence reaches the forest, maddening it's inhabitants and rising the dead that had meet their fate in the forest. A lumber camp is not an unusual sight in the forest.
 
 # Filmoor Road
 
