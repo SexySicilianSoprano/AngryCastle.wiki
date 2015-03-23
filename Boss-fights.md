@@ -1,4 +1,4 @@
-# Lumbroff Boss 1 - Captain Bolivar (undead)
+# Boss 1 Lumbroff  - Captain Bolivar (undead)
 
 Description: a mutated cadaver, mostly skeleton but has mutated pieces of flesh here and there. A bit larger than normal skeletons. Has some leftover armor and cloth covering him. Wields a greatsword.
 
@@ -9,7 +9,7 @@ Stats:
 - Hits for 2 damage with sword swing, 1 damage upon contact
 - Pattern: walks back and forth mostly. When near the player, he starts to swing his mighty weapon. The swing takes a couple of seconds to charge, so that player has time to land in a hit or two and move out of the way. Sometimes he jumps to the other side of the screen and starts running towards the other side, stopping there for a moment. The player has to jump over him and then gets to land on a few hits before he starts moving again.
 
-# Hamond Boss 2 - Maddened Gargantuan Devil Bat
+# Boss 2 Hamond  - Maddened Gargantuan Devil Bat
 
 Description: A giant demon-ish bat that's gone mad with the Spirit of Insanity's influence. Is the size of two men, has huge, sharp claws and bites viciously.
 
