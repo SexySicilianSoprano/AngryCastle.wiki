@@ -1,4 +1,4 @@
-# Lumbroff Boss - Captain Bolivar (undead)
+# Lumbroff Boss 1 - Captain Bolivar (undead)
 
 Description: a mutated cadaver, mostly skeleton but has mutated pieces of flesh here and there. A bit larger than normal skeletons. Has some leftover armor and cloth covering him. Wields a greatsword.
 
