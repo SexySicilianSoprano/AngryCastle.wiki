@@ -13,3 +13,6 @@ Mostly a flatland, has grass, some trees, fields and small rivers. The sky is cl
 # Mountain Shrine
 
 Long ago, a small shrine in the name of an ancient god had been erected at the base of a great mountain that borders two rival nations. The mountain is a sacred place and thus made forbidden to pass in the name of conquest. Only monks, priest and other men of faith travel the mountain to find their light. The shrine itself looks bit similar to traditional Shinto shrines in Japan. An old man of faith guards the shrine and tends to visitors and other holy men that wish to scale the mountain. The old man is but a humble-looking priest yet he is able to transfer energies from holy artifacts to armaments. The old man is the priest that upgrades player's weapon at some point of the game.
+
+Example for shrine
+http://freethumbs.dreamstime.com/12/big/free_122215.jpg
