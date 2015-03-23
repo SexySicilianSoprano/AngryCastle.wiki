@@ -6,7 +6,8 @@ A small village in the middle of nowhere. The people are poor but relatively hap
 
 A thick and a bit dark forest. Known to claim lives of unsuspecting travelers that are unfamiliar with the forest's tricks. Many beasts and magical beings inhabit the forest, on rare and unlucky occasions one can fall into a mimic's trap. Those who know how the forests inner workings can pass by and even live in the forest without bigger problems. The Spirit of Insanity's influence reaches the forest, maddening it's inhabitants and rising the dead that had meet their fate in the forest. A lumber camp is not an unusual sight in the forest.
 
-examples http://www.mrwallpaper.com/wallpapers/thick-wood.jpg
+examples
+http://www.mrwallpaper.com/wallpapers/thick-wood.jpg
 
 http://imgstocks.com/wp-content/uploads/2013/12/Lush-green-forest-desktop-wallpaper.jpg
 
@@ -15,6 +16,14 @@ http://upload.wikimedia.org/wikipedia/commons/e/e5/2013-05-06_15_15_05_View_sout
 # Filmoor Road
 
 Mostly a flatland, has grass, some trees, fields and small rivers. The sky is clear. Mountains and forest borders can be seen in the distance. A peaceful area, though during the Spirit of Insanity's influence some undead bandits, merchants and maddened beasts wreak a havoc there.
+
+examples
+
+http://www.westria.org/gallery3/var/albums/royal-domain/09_the_delta_is_flat.jpg?m=1319617609
+http://www.townoffrisco.com/wp-content/uploads/2009/03/pra-ball-field-sep-07-022.jpg
+http://www.phototravelpages.com/wallpapers/field_3_1152.jpg
+http://hqwallbase.com/images/big/field-1505769.jpg
+http://khongthe.com/wallpapers/nature/wheat-field-209048.jpg
 
 # Mountain Shrine
 
