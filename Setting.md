@@ -38,6 +38,18 @@ The game features items and weapons that are fantasy-based in nature but believa
 ## Map
 ![](http://n4keju00.studyingroom.net/angrycastle/map.jpg)
 
+## Levels
+
+### Towns
+1. Lumbroff (starting town)
+2. Bojvin / Fhaisbor (coast town)
+3. Town 3 (near the castle)
+4. Town 4 (near the Valley of Thousand souls, perhaps in the fork of Erreck and Aragas roads
+5. Town 5 (a remote, secluded town somewhere)
+
+### Other levels
+around 15 other levels
+
 ## Level References
 
 ### Filmoor Road
