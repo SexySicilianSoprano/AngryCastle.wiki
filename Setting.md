@@ -11,9 +11,11 @@ The game is set in a fantasy world inspired by middle and eastern european cultu
 Game has two types of NPCs: Hostile and Friendly. Hostile being the enemies that try to kill the progatonist and Friendly being either background NPCs, like villagers that run around or tell the protagonist to do something, or shopkeepers that sell you items to aid you in your quest.
 
 * Q(juha): Are there villagers who might want to mislead or hurt the player?
+* Q(juha): Is there any sort of plot going on besides just surviving the calamity?
 
 The game features items and weapons that are fantasy-based in nature but believable. Nothing overwhelmingly pompous, overpowered, too much out of place or just overly **retarded**. The world is kind of dark and murky, the village is poor and should look that too. The protagonist is a traveler and an expert at monster hunting, also old, his design is rugged, burdened and battleworn. The protagonist's weapons look used and worn, his main weapon is a large blade that might not be practical in real world or in the hands of a normal man.
 
+* Q(juha): What are the bigger towns in the game and why are they that way?
 * Q(juha): What sort of items would make the game world feel deeper?
 * Q(juha): What sort of NPC's should the game have?
 * Q(juha): How did the main character start as a monster hunter?
