@@ -58,9 +58,17 @@ Upgrades go as following:
 4. Mysterious Artifact = Really hard to find. Bring it to the mystic. Special effect: damage done to boss monsters increased by 1.5x.
 
 There are a certain places where to save your game, ie. in the first village you can save your game after the first battle by interacting with the save-statue. There is no auto-save option.
+
+* Q(juha): What are all the save points?
+
 Drinking sanity potions and visiting towns refills your sanity.
 If sanity drops to 0, player will go insane and die with death animation that implies him going crazy.
 Player can use world map at all times but areas need to be explored in order to see it in the world map. World map is fogged in the beginning.
 The insanity is only beginning. As the player progresses in the game, so will insanity.
+
+* Q(juha): How does the insanity progress?
+
 Insanity spreads when time goes by. If player dies and respawns, insanity will progress as normal. The more you die, the more insanity is ahead of you.
 Player interacts with save statues to save the game, random villagers give random comments and potentially hints of what should be done. Player interacts with shopkeeper to buy or sell items such as power-ups and spells. Player interacts with quest items. In example player needs to find certain objects in order to get certain places.
+
+* Q(juha): What specific quests are there in the game?
