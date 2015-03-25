@@ -33,11 +33,17 @@ Spirit of Insanity commands enemies to fight against the main character. Since w
 
 Some skeletons come in formations -> Elite Skeletons that attack only in formation and move in packs only. In order to make skeletons look more frightening, they have scraps of clothes on them and look more human. They still possess a lingering fragment of a soul, thus still have a hint of rationality to not hunt alone.
 
+* Q(juha): If the skeletons can do formations, what other sort of form could there be to the insanity?
+
 Nighttime and daytime have different enemies, for example bats at night and ravens at day. Forests hold beasts and creatures that could harm or cause frightfulness among humans. There isn't any small birds that attack the player.
 Enemy has movement patterns to give more challenge to hit them.
+
+* Q(juha): Does the night affect anything besides the variety of enemies?
 
 The placement of enemies in level environment can give certain challenge. For example, in order to progress in level ,you need to enter a small space with an enemy that circles in it. You have to make your move in the right moment, otherwise enemy walks into you and you take damage.
 Besides melee combat, enemies can shoot projectiles, in example flying skulls shoot fireballs.
 When you touch or land on an enemy, you will take damage.
+
+* Q(juha): Is there a way to prevent from taking damage from enemies?
 
 * NOTE(joona): Here's a good looking enemy: http://i0.wp.com/pulptastic.com/wp-content/uploads/2015/02/popcorn.jpg?resize=465%2C474
