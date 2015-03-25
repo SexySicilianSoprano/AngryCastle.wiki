@@ -20,3 +20,5 @@ Backstory: Gargantuan Devil Bats are usually a rare sight for humans. They live 
 Stats:
 - Takes about 25-35 hits to kill
 - 1 damage upon contact, 2 damage for claw attack and 2 damage for bites/
+
+* Q(juha): How does the bat attack?
