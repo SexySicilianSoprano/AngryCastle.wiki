@@ -16,6 +16,7 @@ If you answers to any of the questions on the Wiki make them full sentences. No 
 For the game to be ready for any sort of release, the story and levels need to be ready and be playable without any major problems and too many minor problems, regardless if there are any enemies or not. The control must be in a functioning level, subweapons and spells must work somehow, no existing boss should be undefeatable. The program itself should be stable in normal gameplay.
 
 * Q(juha): How do we assure that the program is stable in normal gameplay?
+* Q(juha): What kind of things would likely be problems with the levels?
 
 The motto is "quality over quantity". It doesn't necessarily need to be able to wrestle in the same league as the genre's big-shots, such as the Megaman series, Shovel Knight, Cave Story and so on, but it should aspire to bring in new flavor to the genre in general. The main inspirant of this game is the Castlevania-series and it should be visible from the look of this game, while still being an individual and not a carbon copy of Castlevania.
 
@@ -26,6 +27,7 @@ In order for the game to be successful, it needs to do something new or unexpect
 
 * Q(juha): If you think about the things that you would expect from a game like this, what would then be unexpected in contrast?
 * Q(juha): What would constitute as "nonesense"?
+* Q(juha): What do RPG elements bring to a game like this and what do they take away?
 
 * Q(juha): What is the minimum that needs to be done for the game to be ready for release?
 
