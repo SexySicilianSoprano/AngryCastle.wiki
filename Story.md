@@ -2,11 +2,14 @@ There once was a madman, Garcoli. And well, he died. Faced a public execution af
 
 The protagonist of this story is Grant, an old man in his 50's in a coat. Nobody really knows anything about the man, but he's actually a veteran monster hunter, a real professional. He's traveling around the continent, searching for work. One day he decides to stay at a small village for the night. However, in the middle of the night the village is attacked by corrupted and mutated monsters. Grant protects the village from certain destruction. After the attack, the villages cheer for victory, but then realize they need more supplies to counter an attack themselves. They ask Grant if he could travel to Hammond Forest to check out on a lumber encampment for men, wood and weapons.
 
+* Q(juha): How does killing monsters make a living? Are there usually a lot of monsters in the world?
+
 Grant enters the forest and eventually finds the encampment. They're mostly fine, but they haven't seen their foreman for a while. They cannot leave without him. Grant starts to search for him. Eventually he finds
 
  but some start worrying if the harbor city Bojvin is fine. Grant is paid for helping the villages and as he learns about their concerns, he decides to travel to Bojvin to see if they need help with any monsters.
 
-
+* Q(juha): Could there be hints about the bigger plot at the beginning for a curious player?
+* Q(juha): Is there something the villagers wouldn't like the player finding out about?
 
 * Story Elements and/or possibly features
 * NOTE(joona): The maddened soul of long-dead madman is awaken by a foolhardy member of small dead-worshiping cult. Almost all the cult's members are killed when the Maddened Soul becomes the Spirit of Insanity, absorbing their energies. The only survivor is the soul itself, and this certain foolhardy member. The hero meets this foolhardy member at a tavern or someplace and finds out that he has gone either insane and quiet or bragging and loud about how he managed to wake up a big bad demon.
