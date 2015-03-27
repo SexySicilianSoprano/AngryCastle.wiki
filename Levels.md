@@ -18,3 +18,4 @@ http://www.mapeditor.org/
 * **GameLayer**: the layer where the action happens, ground etc.
 * **BackgroundLayer**: for the visible trees, houses, etc.
 * **SilhouetteLayer**: for the black silhouettes.
+* **Triggers**: object layer for all the triggers, codeobjects, and instructions.
