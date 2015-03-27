@@ -10,3 +10,11 @@ http://www.mapeditor.org/
 
 ![](http://i.imgur.com/RiWFac4.png)
 
+## Level Properties
+
+### Layers
+
+* **ForegroundLayer**: for things that are drawn in front of the players, like fences etc.
+* **GameLayer**: the layer where the action happens, ground etc.
+* **BackgroundLayer**: for the visible trees, houses, etc.
+* **SilhouetteLayer**: for the black silhouettes.
