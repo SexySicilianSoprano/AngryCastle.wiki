@@ -32,17 +32,43 @@ http://www.mapeditor.org/
 * **playerSpawnLeft**: determines the position on the left side of the map, where the player can spawn in. X and Y positions in the properties specify the tile where the player character's feet will be in.
 * **playerSpawnRight**: determines the position on the right side of the map, where the player can spawn in. X and Y positions in the properties specify the tile where the player character's feet will be in.
 
-#### Doors ####
+#### Doors
 Name: **door_01**: determines a point of a door in the level. The size should be a little bigger than the door itself (e.g. 34 x 42).
+* **type**: set to 'door'.
 
 * **Custom properties:**
-* **type**: set to 'door'.
 * **changeLevel**: determines the level where the player will spawn when they exit in this door.
 * **spawn**: determines the point in the target level where the player will spawn.
 
-#### Signs ####
+#### Signs
 Name: **sign_01**: determines a point of a sign in the level. The size should be a little bigger than the door itself (e.g. 24 x 40).
+* **type**: set to 'sign'.
 
 * **Custom properties:**
-* **type**: set to 'sign'.
 * **text**: type in the text the player will when at the sign.
+
+#### Enemy Spawns
+
+* **type**: set to 'enemySpawn'.
+
+* **Custom properties:**
+* **amount**: amount of enemies spawning at this location. Normally 1.
+* **enemyType**: name of the type of the enemy, e.g. "skeleton".
+
+
+#### NPC Spawns
+
+* **type**: set to 'npcSpawn'.
+
+* **Custom properties:**
+* **npcType**: "commoner", "merchant", or "monk".
+* **script**: the script used for dialogue.
+
+
+#### Items
+
+* **type**: set to 'item'.
+
+* **Custom properties:**
+* **itemType**: "gold", etc.
+* **value**: value of the item.
