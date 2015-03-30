@@ -49,6 +49,8 @@ Name: **sign_01**: determines a point of a sign in the level. The size should be
 
 #### Enemy Spawns
 
+Example name: "enemy_spawn_01".
+
 * **type**: set to 'enemySpawn'.
 
 * **Custom properties:**
@@ -58,12 +60,12 @@ Name: **sign_01**: determines a point of a sign in the level. The size should be
 
 #### NPC Spawns
 
+Interactions with this NPC are based on its name. Example name: "lumbroffMerchant_01".
 * **type**: set to 'npcSpawn'.
 
 * **Custom properties:**
 * **npcType**: "commoner", "merchant", or "monk".
 * **script**: the script used for dialogue.
-
 
 #### Items
 
