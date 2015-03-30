@@ -39,3 +39,10 @@ Name: **door_01**: determines a point of a door in the level. The size should be
 * **type**: set to 'door'.
 * **changeLevel**: determines the level where the player will spawn when they exit in this door.
 * **spawn**: determines the point in the target level where the player will spawn.
+
+#### Signs ####
+Name: **sign_01**: determines a point of a sign in the level. The size should be a little bigger than the door itself (e.g. 24 x 40).
+
+* **Custom properties:**
+* **type**: set to 'sign'.
+* **text**: type in the text the player will when at the sign.
