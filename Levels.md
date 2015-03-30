@@ -35,7 +35,7 @@ http://www.mapeditor.org/
 #### Doors ####
 Name: **door_01**: determines a point of a door in the level. The size should be a little bigger than the door itself (e.g. 34 x 42).
 
-** **Custom properties:**
-** **type**: set to 'door'.
-** **changeLevel**: determines the level where the player will spawn when they exit in this door.
-** **spawn**: determines the point in the target level where the player will spawn.
+* **Custom properties:**
+* **type**: set to 'door'.
+* **changeLevel**: determines the level where the player will spawn when they exit in this door.
+* **spawn**: determines the point in the target level where the player will spawn.
