@@ -148,9 +148,17 @@ Abomination - Monstrous Corpse Construct
 * Stats - takes 12-15 hits to kill, it's almost like a miniboss but not quite. 2 damage upon contact, its axe swing deals 6 damage.
 * Pattern - It stands by itself and hulks around slowly. When the player gets close, it starts swinging it's axe. A single strike takes some seconds to charge, making time for the player to land a few hits and run away. During it's "attack mode" it starts spawning flying skulls at the player. In between attacks it slowly walks towards the player.
 
-Abomination - Spirit Cage
+Abomination - Soul Prison
 
-*Description - A bizarre corpse construct that carries around a large iron coffer that holds agitated spirits. It doesn't do much by itself, but the coffer releases ghosts to attack any living creature
+* Description - A bizarre corpse construct that carries around a large iron cage that glows in purple and holds agitated spirits. It doesn't do much by itself, but the coffer releases ghosts to attack any living creature. It'a tough abomination that will take a lot of punishment before it dies.
+* Stats - Takes 17-20 hits to kill. 1 damage upon impact.
+* Pattern - It crawls around with it's iron cage, once an enemy closes by it stops and starts releasing ghosts that will spawn randomly around a certain diameter.
+
+Abomination - Lich
+
+* Description - In life, Liches were powerful mages, or at very least apprentices. Even after death the magical adeptity remains in a corpse. When the Spirit of Insanity's influence crawled into their graves, they weren't sucked into the Spirit of Insanity but instead were reanimated in a manner that they could tap into their previous magical talents. Now maddened and their powers strengthened by the chaotic elements, they raise the dead to do their bidding and spew spells like spit to harm anything they deem harmful. They wear torn mage clothes and other rugs, channel magic through their hands and staves. They're tenacious and hard to kill.
+* Stats - Takes 10-12 hits to kill, 2 damage upon impact. Chaos bolts deal 4 damage.
+* Patterns - They just stand around, spawning normal skeletons around them. When player gets close, they start throwing around chaos bolts at the player, spawning more normal skeletons. They occasionally teleport on the other side of the screen, usually behind the player. Will tenaciously chase the player unless slain or player exits the level.
 
 
 Spirit of Insanity engulfs living creatures' souls and turns them into corrupted dead creatures and monsters. That gives it more strength. The more days the player takes to complete the game the harder the spirit of insanity becomes to beat.
