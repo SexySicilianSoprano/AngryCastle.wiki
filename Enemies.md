@@ -8,19 +8,91 @@ Monsters are not similar what the main character has encountered before. That is
 
 Spirit of insanity awakens the dead and wild-life creatures evolve into monsters by it.
 
-* Skeleton
-* Werewolf
-* Vampire
-* Banshees
-* Wailing spectres
-* Ghosts
-* Flying Skulls
-* Mimics (Hard to shrug off, disguises as a treasure chests and young maidens. Will manage to kill an unsuspecting player in few hits)
-* Ravens
-* Bats
-* Human-sized bats
-* Abominations (Many creatures smelt into one creature)
-* Mutated and insane/strange versions of all above
+Skeletons
+
+* Description - your standard, friendly neighborhood skeleton. Well, not so friendly. They're almost mindless fighters, who possess only a small fraction of their soul, that just swing their weapons at random. They're either dead peasants, travelers, bandits or low-rank soldiers. Have some pieces of cloth and rusty, broken weapons or wooden sticks.
+* Stats - take a hit or two to defeat, don't really do much damage themselves. Deal 1 damage upon contact.
+* Pattern - pretty much just walk around slowly and swing their weapons at random.
+
+Skeleton Soldier / Elite Skeleton
+
+* Description - Unlike normal skeletons, these fellas used to be imperial soldiers, palace guardsmen and medium-rank officers. They used to be of stronger mind than your average Joe, so they possess a bit more of their original soul than regular skeletons, thus remaining a bit more intelligence than them. They attack only in packs and are able to guard a place for, well, whatever reason. They possess actual weapons and armor.
+* Stats - take about 4 - 5 hits to kill. They deal 1 damage upon contact and their weapon swings deal 3 damage. Charging deals 2 damage.
+* Pattern - They're never alone, they attack in groups of at least 2. When the player gets close, they will move back and forth, always shielding themselves. They focus their attacks for a couple of seconds, giving the player some time to land a few hits before having to move out of the way. They may also charge at the player, running straight at him in attempt to ram through him. Once they get past the player, they stop for a moment.
+
+Werewolf, mutated
+
+* Description - Not the regular kind of werewolf, but a mutated one. Driven insane by the Spirit of Insanity's energies, their flesh has begun to bizarrely mutate. They've grown a set of really runty wings that allow them to jump/glide a bit further, their other arm has grown thicker in size and now has spikes.
+* Stats - take about 5-6 hits to kill. They deal 2 damage upon contact. Normal claw attack deals 3 damage. Aerial spiked fist deals 5 damage when it hits.
+* Pattern - Will roam around aimlessly. When one spots the player, they start attacking at random. They may just run towards the player in attempt to ram him, they might come closer and swing their claws or they might jump, glide a bit and then attempt to drop spiked fist first at the player for heavy damage
+
+Vampire
+
+* Description - Almost the regular kind, but not quite. Almost immortal creatures that were previously human and are really hard to kill. Driven mad and feral by Spirit of Insanity's energies, they hide in trees and dark places just waiting for something to lunge at. They're mostly human-like, still possess some torn clothing but behave like beasts and have flaring red eyes. They can climb walls and ceilings.
+* Stats - Take about 3-4 hits to kill. They deal 1 damage upon contact. Their pouncing attack deals 2 damage.
+* Pattern - They remain hidden in the background or in dark places until the player comes close enough. They will then start wildly pouncing on the player, dealing low damage per bounce but repeating it fast unless defeated. Once they "die", they will retreat and run off, disappearing into the wild.
+
+Banshee
+
+* Description - An agitated spirit of a dead woman that now roams the world of the living in a ghost form, maddened by the Spirit of Insanity's influence. They look spectral, hover in the air, appear like they're wearing a white dress and their hair look stiff and bizarre. In their angst and anguish they lash it out on living humans. What they don't realize is that their shrieks take a projectile form that is actually deadly to the living.
+* Stats - Take about 3 hits to kill. They don't deal any damage upon contact. Their sound projectiles deal 2 damage each.
+* Pattern - They fly around aimlessly or just hover in the air. Once they spot the player, they start screaming at him, attacking him with their sound projectiles. The projectiles aren't really that fast, but there's always a number of them coming at the player. Banshees are always in packs of 2 or more. 
+
+Wailing spectre
+
+* Description - An agitated spirit of a knight or soldier that died with doubt in their heart. They're spectral, hover in the air, look like they're wearing shiny armor and carrying a spear or a sword. In their angst and anguish they mistake any living human for someone they hate, an enemy or someone else who killed them and starts furiously attacking them.
+* Stats - Take about 4-5 hits to kill. They don't deal any damage upon contact. Their charge and weapon swings deal 2 damage
+* Pattern - They fly around aimlessly or just hover in the air. Once they spot a player, they charge at him weapon first or come closer and try to swing their weapon at the player. They can be found alone but sometimes are in packs of 2 or more.
+
+Ghosts
+
+* Description - A risen spirit of a peasant, a lumberjack, seamen or other regular people. Not that angry though, but due Spirit of Insanity's influence they're driven to harm the living. They hover in the air, look spectral and look like they're wearing normal clothes. They have no big regrets and just wish to be laid to rest.
+* Stats - take a single hit to kill. Deal 1 damage upon contact.
+* Description - Fly around aimlessly or hover in the air in large numbers. Upon spotting the player they start closing in towards the player slowly, they do not attack per se, but they try to hug the player to deal damage to him. When defeated and laid to rest, they "explode" and the their soul is seen flying upwards.
+
+Flying Skulls
+
+* Description - an animated skull of a human or animal that is set ablaze with fire, ice flame, poison gas or shadow magic or other destructive magic. They just fly around mindlessly, magically ordered to seek out living things to fly at.
+* Stats - take a single hit to kill. Deal 1 damage upon contact.
+* Pattern - They spawn at the end of the screen and fly in a single direction in zig-zag pattern (yes, your typical medusa-head) and that's about it.
+
+Mimic (maiden)
+
+* Description - A magical creature that takes the form of a sweet maiden that lures unsuspecting travelers close only to assault them for devouring.
+* Stats - 2 health points. Deals 3 damage by swinging a claw, 1 damage upon contact.
+* Pattern - Just stands in one place, alluring prey with feminine viles. Once the target is close, the mimic pounces at the target, swinging it's previously hidden claw at the target. It then enters into "battle stance" baring it's fangs and claw at the traveler before pouncing again. Waits a moment between pounces. Will chase until dead or not in same screen anymore.
+
+Mimic (treasure chest)
+* Description - A magical creature that takes the form of a treasure chest. It waits patiently to hunt and devour unsuspecting travelers and treasure hunters.
+* Stats - 2 health points. Deals 3 damage by biting, 1 damage upon contact.
+* Pattern - Just sits there, waiting patiently until someone tries to open it. Once someone opens them, they immediately bite and starts hopping around to bite the prey to death.
+
+Ravens and Bats
+
+* Description - Maddened and agitated dark birds/ bats that attack anyone who passes by. Your standard bird/bat type enemy.
+* Stats - take a single hit to die. Deal 1 damage upon contact.
+* Pattern - Just sit in a spot and they dive in to attack anyone in close proximity. Once they start their attack, they won't stop unless killed or player walks enough far away.
+
+Giant Devil Bats
+
+* Description - Much like their even huger cousins, they're about the size of a human, have this dark and red skin and look devilish. They're normally pretty harmless to humans and usually just hunt rodents and other small animals. Now that the Spirit of Insanity's energies influence any primal beast and dead soul, they're agitated and seek out to harm anything they come across.
+* Stats - take 4-5 hits to kill. Deal 1 damage upon contact. Diving attack deals 3 damage.
+* Pattern - Fly around agitatedly or sit in place. When they spot the player, they will dive and try to hit the player. Will continue attacking unless slain or the player runs far enough away from them.
+
+Abomination - Owlman
+
+* Description - a mutant hybrid of a man and an owl. Their heads resemble owl's, have mutated flesh and feathers stick out here and there, especially arms. Their upper jaw is of an owl's beak, the lower jaw is of human's. Their hands are of humans, but are larger and have claws. They may have some torn clothes on, but don't really feel like wearing them. They sit around in trees and sometimes assault living things.
+* Stats - 3 hits to kill, 1 damage upon intact, claw attack deals 2 damage
+* Pattern - Just sit around, watching. May attack a player or just sit and watch. If they do attack, they start lunging at the player, swinging their claw wildly at him. Will follow unless exit the level or killed.
+
+Abomination - Spiked wolf
+
+* Description - A mutated forest prowler. It has lost some of its mane due mutating flesh taking over some parts of it's body. Mutated spikes erupt from the wolf's flesh, it's face and muzzle is twisted and torn, has some teeth growing out of bounds and changing color.
+* Stats - 3 health points. Deals 1 damage upon contact.
+* Pattern - Walks around. When player gets closer, starts lunging towards the player. Will follow until exits screen or is killed.
+
+Abomination - 
+
 
 Spirit of Insanity engulfs living creatures' souls and turns them into corrupted dead creatures and monsters. That gives it more strength. The more days the player takes to complete the game the harder the spirit of insanity becomes to beat.
 
