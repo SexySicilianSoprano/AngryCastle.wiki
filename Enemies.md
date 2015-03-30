@@ -8,9 +8,60 @@ Monsters are not similar what the main character has encountered before. That is
 
 Spirit of insanity awakens the dead and wild-life creatures evolve into monsters by it.
 
-Skeletons
+## List of enemies and where to find them
 
-* Description - your standard, friendly neighborhood skeleton. Well, not so friendly. They're almost mindless fighters, who possess only a small fraction of their soul, that just swing their weapons at random. They're either dead peasants, travelers, bandits or low-rank soldiers. Have some pieces of cloth and rusty, broken weapons or wooden sticks.
+### Lumbroff
+* Skeletons/zombies (skeleton)
+* Ravens (raven)
+
+### Hamond
+* Skeletons/zombies (skeleton)
+* Bats (bat)
+* Mimic - maiden (mimicmaiden)
+* Abomination - Spiked Wolf (SpikedWolf)
+* Abomination - Owlman (Owlman)
+
+### Filmoor
+* Skeletons/zombies (skeleton)
+* Ravens (raven)
+* Mimic (maiden)
+* Abomination - Spiked Wolf (spikedwolf)
+
+
+### Shore City Bojvin (after destruction)
+* Elite Skeletons (eliteskeleton)
+* Ravens (raven)
+* Ghosts (ghost)
+* Wailing Spectres (spectre)
+* Banshees (banshee)
+
+### Olaf Road
+* Skeletons/zombies (skeleton)
+* Ravens (raven)
+* Mimic - maiden (mimicmaiden)
+
+### Aragas road
+* Skeletons/zombies (skeleton)
+* Elite skeletons (eliteskeleton)
+* Ravens (raven)
+* Giant Devil Bats (giantbat)
+* Mimics - Treasure chest (mimictreasure)
+* Werewolf (werewolf)
+
+### Errick Forest
+* Elite skeletons (eliteskeleton)
+* Abomination - Monstrous Corpse Construct (construct)
+* Giant Devil Bats (giantbat)
+* Ghosts (ghost)
+* Vampire (vampire)
+* Banshees (banshee)
+* Mimics - Treasure chest (mimictreasure)
+* Werewolf (werewolf)
+
+
+Skeletons and zombies
+
+* Description - your standard, friendly neighborhood skeleton/zombie. Well, not so friendly. They're almost mindless fighters, who possess only a small fraction of their soul, that just swing their weapons at random. They're either dead peasants, travelers, bandits or low-rank soldiers. Have some pieces of cloth and rusty, broken weapons or wooden sticks.
 * Stats - take a hit or two to defeat, don't really do much damage themselves. Deal 1 damage upon contact.
 * Pattern - pretty much just walk around slowly and swing their weapons at random.
 
@@ -38,7 +89,7 @@ Banshee
 * Stats - Take about 3 hits to kill. They don't deal any damage upon contact. Their sound projectiles deal 2 damage each.
 * Pattern - They fly around aimlessly or just hover in the air. Once they spot the player, they start screaming at him, attacking him with their sound projectiles. The projectiles aren't really that fast, but there's always a number of them coming at the player. Banshees are always in packs of 2 or more. 
 
-Wailing spectre
+Wailing Spectre
 
 * Description - An agitated spirit of a knight or soldier that died with doubt in their heart. They're spectral, hover in the air, look like they're wearing shiny armor and carrying a spear or a sword. In their angst and anguish they mistake any living human for someone they hate, an enemy or someone else who killed them and starts furiously attacking them.
 * Stats - Take about 4-5 hits to kill. They don't deal any damage upon contact. Their charge and weapon swings deal 2 damage
@@ -91,7 +142,15 @@ Abomination - Spiked wolf
 * Stats - 3 health points. Deals 1 damage upon contact.
 * Pattern - Walks around. When player gets closer, starts lunging towards the player. Will follow until exits screen or is killed.
 
-Abomination - 
+Abomination - Monstrous Corpse Construct
+
+* Description - a monstrous construct made of bones and mutated flesh. The construct became to be when an undead corpse's flesh started mutating and pulling in bones, souls and other materials. It is in a humane shape, however it's at least two times the size of a normal man, in height and thickness. It has five skulls as its head, it protects its small fleshy body by covering it with bones and old metals. It's arms are huge and it wields a great axe made of spines, skulls and metals. It doesn't actually serve a purpose, but it blocks ways and is very aggressive and dangerous to those who come close. It also has a lot of magic-enchanted skulls to throw around.
+* Stats - takes 12-15 hits to kill, it's almost like a miniboss but not quite. 2 damage upon contact, its axe swing deals 6 damage.
+* Pattern - It stands by itself and hulks around slowly. When the player gets close, it starts swinging it's axe. A single strike takes some seconds to charge, making time for the player to land a few hits and run away. During it's "attack mode" it starts spawning flying skulls at the player. In between attacks it slowly walks towards the player.
+
+Abomination - Spirit Cage
+
+*Description - A bizarre corpse construct that carries around a large iron coffer that holds agitated spirits. It doesn't do much by itself, but the coffer releases ghosts to attack any living creature
 
 
 Spirit of Insanity engulfs living creatures' souls and turns them into corrupted dead creatures and monsters. That gives it more strength. The more days the player takes to complete the game the harder the spirit of insanity becomes to beat.
