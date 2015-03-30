@@ -86,6 +86,20 @@ Hamond Road, leading east to the sea, is at first very calm-looking with some tr
 
 * http://nelleke.deviantart.com/art/Follow-The-Light-515792607
 
+### Shore City Bojvin/Fhaisboor
+
+A large city by the shore, influenced by ancient and old greek and italian architecture. It's well guarded, it has a harbor and is known for it's for the amount of fish it produces to nearby towns and villages.
+
+* http://www.visitgreece.gr/deployedFiles/StaticFiles/Photos/monastiraki_photo%20Y%20Skoulas_510.jpg
+* http://images.fineartamerica.com/images-medium-large-5/italy-architecture-bob-coates.jpg
+* http://static.panoramio.com/photos/original/39258005.jpg
+* http://www.thierrydehove.com/wordpress/florence/italian-architecture-03.jpg
+* http://coolwallpaperz.info/user-content/uploads/wall/o/54/architecture-us-com-portofino-italy-1445195.jpg
+
+### Olaf Road
+
+* 
+
 ### Other
 * http://celem.deviantart.com/art/Stock-Spring-Melt-456842840
 * http://tvurk.deviantart.com/art/The-Turning-Point-517740913
