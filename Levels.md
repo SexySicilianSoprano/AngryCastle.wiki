@@ -31,7 +31,10 @@ http://www.mapeditor.org/
 
 * **playerSpawnLeft**: determines the position on the left side of the map, where the player can spawn in. X and Y positions in the properties specify the tile where the player character's feet will be in.
 * **playerSpawnRight**: determines the position on the right side of the map, where the player can spawn in. X and Y positions in the properties specify the tile where the player character's feet will be in.
-* **door_01**: determines a point of a door in the level. The size should be a little bigger than the door itself (e.g. 34 x 42).
+
+#### Doors ####
+Name: **door_01**: determines a point of a door in the level. The size should be a little bigger than the door itself (e.g. 34 x 42).
+
 ** **Custom properties:**
 ** **type**: set to 'door'.
 ** **changeLevel**: determines the level where the player will spawn when they exit in this door.
