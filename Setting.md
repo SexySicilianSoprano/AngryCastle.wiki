@@ -98,7 +98,14 @@ A large city by the shore, influenced by ancient and old greek and italian archi
 
 ### Olaf Road
 
-* 
+A seaside road on the top of a cliff with some grass and some red rocks/sand, there's a nice view of the ocean in the background. The sky is clear.
+
+* http://p2e.mobi/wp-content/uploads/seaside-road-9.jpg - minus the pavement
+* http://thumbs.dreamstime.com/z/seaside-road-27931457.jpg
+* http://www.famouskorea.com/images/uleungdo1.jpg
+* http://static.panoramio.com/photos/large/13223655.jpg
+* https://jeaninelucienne.files.wordpress.com/2013/10/dsc_2849.jpg
+* http://previews.123rf.com/images/kavram/kavram1111/kavram111100008/11111691-A-great-viaduct-Seaside-road-on-the-Pacific-coast-California-USA-Stock-Photo.jpg
 
 ### Other
 * http://celem.deviantart.com/art/Stock-Spring-Melt-456842840
