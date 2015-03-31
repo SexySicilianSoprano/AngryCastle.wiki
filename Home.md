@@ -12,3 +12,4 @@ The development is done in C++ with SDL2 and Microsoft Visual C++ Compiler. The 
 * Juha Keränen (programming, design, graphics)
 * Joona Kela (graphics, design)
 * Karl Sartorisio (programming, design, concept art)
+* Jouni Mäkelä (programming)
