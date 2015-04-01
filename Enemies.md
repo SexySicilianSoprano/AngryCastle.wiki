@@ -18,13 +18,13 @@ Spirit of insanity awakens the dead and wild-life creatures evolve into monsters
 * Skeletons/zombies (skeleton)
 * Bats (bat)
 * Mimic - maiden (mimicmaiden)
-* Abomination - Spiked Wolf (SpikedWolf)
-* Abomination - Owlman (Owlman)
+* Abomination - Spiked Wolf (spikedwolf)
+* Abomination - Owlman (owlman)
 
 ### Filmoor
 * Skeletons/zombies (skeleton)
 * Ravens (raven)
-* Mimic (maiden)
+* Mimic (mimicmaiden)
 * Abomination - Spiked Wolf (spikedwolf)
 
 
