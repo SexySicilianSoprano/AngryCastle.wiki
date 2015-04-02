@@ -4,6 +4,8 @@ A unified programming practices keep the code clean and well-structured. The int
 File names use the class name and are capitalized. The only exception is `main.cpp`.
 
 The maximum row length is 80 characters.
+Tabs for intending,
+Space for aligning.
 
 ## Markings
 
