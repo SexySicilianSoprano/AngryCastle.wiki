@@ -1,6 +1,10 @@
 ## Level Editor
 http://www.mapeditor.org/
 
+Keyboard Shortcuts:
+
+https://github.com/bjorn/tiled/wiki/Keyboard-Shortcuts
+
 ## New Level Settings
 * Orientation: Orthogonal
 * Tile layer format: XML
