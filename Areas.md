@@ -1,3 +1,7 @@
+# Map
+
+![](http://n4keju00.studyingroom.net/angrycastle/map.jpg)
+
 # Lumbroff
 
 A small village in the middle of nowhere. The people are poor but relatively happy. They harvest lumber and deliver it to cities. Their buildings are made out of forest materials such as wood, bark, twigs, leaves and so on. The village includes a small shop and a village blacksmith that's able to reforge heroes' weapons with simpler metals. The village borders Filmoor Road and Hamond Forest
@@ -33,4 +37,92 @@ Long ago, a small shrine in the name of an ancient god had been erected at the b
 * Q(juha): Is there a penalty for passing the mountain?
 
 Example for shrine
+
 * http://freethumbs.dreamstime.com/12/big/free_122215.jpg
+
+Waterfall Bridge
+
+* http://4dimensional.deviantart.com/art/Valammar-Bridge-525399295
+
+
+## Levels
+
+### Towns
+1. Lumbroff (starting town)
+2. Bojvin / Fhaisbor (coast town)
+3. Town 3 (near the castle)
+4. Town 4 (near the Valley of Thousand souls, perhaps in the fork of Erreck and Aragas roads
+5. Town 5 (a remote, secluded town somewhere)
+
+### Other levels
+around 15 other levels
+
+## Level References
+
+### Filmoor Road
+
+Filmoor Road, west from Lumbroff, is at first rather peaceful-looking but soon turn into a barren, gray wasteland.
+
+* (Road 1) http://jjpeabody.deviantart.com/art/Overgrown-2-516805249
+* (Road 1) http://miguel-santos.deviantart.com/art/Into-the-Future-517093454
+* (Road 2) http://vint26.deviantart.com/art/Evening-Majesty-513411005
+* (Road 2) http://tomazklemensak.deviantart.com/art/Icelandic-pyramid-513451786
+* (Road 2) http://seianti.deviantart.com/art/Old-road-518802830
+* (Road 2) http://patimakowska.deviantart.com/art/Vik-i-Myrdal-II-514148243
+* (Road 3) http://michaelthien.deviantart.com/art/Legendary-Tree-514120544
+* (Road 3) http://capturingthenight.deviantart.com/art/Cathedral-Panorama-517167282
+* (Road 3) http://capturingthenight.deviantart.com/art/The-Cathedral-515632717
+
+### Hamond Road
+Hamond Road, leading east to the sea, is at first very calm-looking with some trees here and there and a lot of open landscape. Then it turns into a bit darker piece of scenary with pinetrees, hillsides, cliffs, and difficult terrain.
+
+* (Road 1) http://schwarzwieebenholz.deviantart.com/art/The-End-is-Near-516017482
+* (Road 1) http://my-shots.deviantart.com/art/Old-Bridge-514661212
+* (Road 1) http://miirex.deviantart.com/art/Forest-secrets-513639626
+* (Road 1) http://valiunic.deviantart.com/art/Mystical-Forest-304253555
+* (Road 1) http://valiunic.deviantart.com/art/Mystical-Forest-II-304725103
+* (Road 2) http://alvarogj.deviantart.com/art/On-the-other-side-of-the-road-515780539
+* (Road 2) http://janek-sedlar.deviantart.com/art/The-light-shine-on-everyone-equally-514675200
+* (Road 2) http://kuschelirmel-stock.deviantart.com/art/Find-Your-Way-09-515491897
+* (Road 3) http://bojkovski.deviantart.com/art/Lost-in-Cold-Dreams-V2-518341870
+* (Road 3) http://jchanders.deviantart.com/art/To-go-or-not-to-go-355407239
+
+### Erreck Road
+
+* http://nelleke.deviantart.com/art/Follow-The-Light-515792607
+
+### Shore City Bojvin/Fhaisboor
+
+A large city by the shore, influenced by ancient and old greek and italian architecture. It's well guarded, it has a harbor and is known for it's for the amount of fish it produces to nearby towns and villages.
+
+* http://www.visitgreece.gr/deployedFiles/StaticFiles/Photos/monastiraki_photo%20Y%20Skoulas_510.jpg
+* http://images.fineartamerica.com/images-medium-large-5/italy-architecture-bob-coates.jpg
+* http://static.panoramio.com/photos/original/39258005.jpg
+* http://www.thierrydehove.com/wordpress/florence/italian-architecture-03.jpg
+* http://coolwallpaperz.info/user-content/uploads/wall/o/54/architecture-us-com-portofino-italy-1445195.jpg
+
+### Olaf Road
+
+A seaside road on the top of a cliff with some grass and some red rocks/sand, there's a nice view of the ocean in the background. The sky is clear.
+
+* http://p2e.mobi/wp-content/uploads/seaside-road-9.jpg - minus the pavement
+* http://thumbs.dreamstime.com/z/seaside-road-27931457.jpg
+* http://www.famouskorea.com/images/uleungdo1.jpg
+* http://static.panoramio.com/photos/large/13223655.jpg
+* https://jeaninelucienne.files.wordpress.com/2013/10/dsc_2849.jpg
+* http://previews.123rf.com/images/kavram/kavram1111/kavram111100008/11111691-A-great-viaduct-Seaside-road-on-the-Pacific-coast-California-USA-Stock-Photo.jpg
+
+### Other
+* http://celem.deviantart.com/art/Stock-Spring-Melt-456842840
+* http://tvurk.deviantart.com/art/The-Turning-Point-517740913
+* http://fc00.deviantart.net/fs71/f/2015/055/4/e/the_path_we_once_walked_by_pajunen-d8jcs4q.jpg
+* http://bojkovski.deviantart.com/art/Serenity-515991022
+* http://memed.deviantart.com/art/Seyyah-516010237
+* http://erynlasgalenphotoart.deviantart.com/art/Natural-arcade-497158787
+* http://erynlasgalenphotoart.deviantart.com/art/Silence-of-the-fog-506984580
+* http://northstar76.deviantart.com/art/Scarlet-forest-514112246
+* http://www.deviantart.com/art/Time-stands-still-513001784
+* http://erynlasgalenphotoart.deviantart.com/art/Fade-to-grey-496936822
+* http://valiunic.deviantart.com/art/Light-In-The-Forest-367585497
+* http://valiunic.deviantart.com/art/Foggy-Woods-III-273490079
+* http://valiunic.deviantart.com/art/Way-through-the-fog-330051085
