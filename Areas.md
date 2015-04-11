@@ -91,7 +91,7 @@ Hamond Road, leading east to the sea, is at first very calm-looking with some tr
 
 * http://nelleke.deviantart.com/art/Follow-The-Light-515792607
 
-### Shore City Bojvin/Fhaisboor
+### Shore City Grema
 
 A large city by the shore, influenced by ancient and old greek and italian architecture. It's well guarded, it has a harbor and is known for it's for the amount of fish it produces to nearby towns and villages.
 
