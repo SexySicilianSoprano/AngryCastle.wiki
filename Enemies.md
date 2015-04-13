@@ -58,7 +58,7 @@ Spirit of insanity awakens the dead and wild-life creatures evolve into monsters
 * Mimics - Treasure chest (mimictreasure)
 * Werewolf (werewolf)
 
-Enemies
+### Enemy description
 
 *NOTE (Karl) - Player's standard stats: 100 hp and 10 dmg. Each upgrade to weapon adds 10 more damage to hits. Enemy damage and health are based on these stats.
 
