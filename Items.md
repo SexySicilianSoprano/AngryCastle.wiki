@@ -13,11 +13,12 @@
 ## Weapon tier 4 - Purelight Pearl
 * Description - A pearl that radiates warm light. Simply touching it makes you feel at peace.
 * Effect - when brought to Shrine Priest, will upgrade your weapon to tier 4
-* Acquired from - Given to you
+* Acquired from - Found in the Deserted Village church after defeating Mongo.
 
 ## Weapon tier 5 - Mysterious Artifact
 * Description - A mysterious object covered in runes you can not translate. It's properties are unknown to you.
 * Effect - when brought to Mystic in Erreck Swamp, will upgrade weapon to tier 5
+* Acquired from - Secret level at sea in Grema
 
 # Weapons
 
@@ -38,13 +39,13 @@
 
 ## Weapon tier 4 - Lightbane
 * Description - A sword blessed by Assar's holy light. Extremely effective in smiting evil beings.
-* Stats - 40 dmg, killing monsters 
-* Acquired from - Return Purelight Pearl to Shrine Priest
+* Stats - 40 dmg, sanity loss is halved 
+* Acquired from - Return Purelight Pearl to Shrine Priest.
 
 ## Weapon tier 5 - Otherworld Blade
-* Description - A mysterious weapon crafted by combining a holy weapon with a mysterious artifact. It's effects are unknown
-* Stats - 50 dmg, +50% damage to boss monsters
-* Acquired from - Return Mysterious Artifact to Mystic at the end of Erreck Swamp
+* Description - A mysterious weapon crafted by combining a holy weapon with a mysterious artifact. It's effects are unknown.
+* Stats - 50 dmg, +50% damage to boss monsters.
+* Acquired from - Return Mysterious Artifact to Mystic at the end of Erreck Swamp.
 
 # Armors
 
@@ -66,16 +67,37 @@
 ## Armor tier 4 - Dragon Scale Shirt
 * Description - A shirt made of dragon scales. Extremely rare and very sturdy.
 * Equip - +75 hp
-* Location - Found in the Deserted Village Church after defeating Mongo
+* Location - Found in the Deserted Village Church after defeating Mongo.
 
 ## Armor tier 5 - Mysterious Tunic
 * Description - An illusive armor with mystic properties. It's entire existence is a mystery.
 * Equip - +150 hp
-* Location - Secret room in Filmoor road that's accessible only after entering Gram's Great Wall.
+* Location - Secret room in Filmoor road.
 
 # subweapons
 
+*NOTE: All subweapons are random drops.
+
 ## Booze n' Torch
+* Description - A bottle of hard liquor and a torch. Need I say more?
+* Effect - on pick up enables Booze n' Torch subweapon ability. Spews fire in a cone.
+
+## Steel Darts
+* Description - A set of steel darts. Used to throw at enemies
+* Effect - on pick up enables Steel Darts subweapon ability. Throws darts in a straight line.
+
+## Wind Pendant
+* Description - A pendant that gives it's wearer's the ability to send a slicing wind at it's foes.
+* Effect - on pick up enables Windslice subweapon ability. Fires a destructible slice of wind in a straight line.
+
+## Gunpowder and Scraps
+* Description - A bag of gunpowder and scraps of various materials. Ideal for improvising explosives.
+* Effect - on pick up enables Improvised Explosives subweapon ability. Throws bombs in an arc that explode upon contact.
+
+# Quest items
+
+## Broken Magic Key
+* Description - 
 
 # consumables
 
