@@ -22,3 +22,12 @@ Stats:
 - 1 damage upon contact, 2 damage for claw attack and 2 damage for bites/
 
 * Q(juha): How does the bat attack?
+
+# Boss 3 Flowerspring Cemetery - Alexandr the Lich
+
+# Boss 4 Deserted Village Church - Mongo the Flesh Construct
+
+# Boss 5 (miniboss) Gram Yard - Twin Guards
+* Basically just two Captain Bolivars in different color and minor detail changes.
+
+# Boss 6 The Pit - The Spirit of Insanity
