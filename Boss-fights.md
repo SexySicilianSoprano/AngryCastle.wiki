@@ -31,3 +31,5 @@ Stats:
 * Basically just two Captain Bolivars in different color and minor detail changes.
 
 # Boss 6 The Pit - The Spirit of Insanity
+
+Description: A strange entity that engulfs the 
