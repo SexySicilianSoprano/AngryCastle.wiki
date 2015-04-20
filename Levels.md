@@ -30,6 +30,7 @@ https://github.com/bjorn/tiled/wiki/Keyboard-Shortcuts
 * **spawnLeft**: give the name of the object in the level where the player will spawn when he exits the left side of the screen.
 * **exitRight**: give the filename of the level where the player will go when he exits the right side of the screen.
 * **spawnRight**: give the name of the object in the level where the player will spawn when he exits the right side of the screen.
+* **drainRate**: Value of ticks in seconds when sanity is drained.
 
 ### Flags (objects)
 
