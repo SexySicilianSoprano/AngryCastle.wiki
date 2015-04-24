@@ -112,6 +112,24 @@ A seaside road on the top of a cliff with some grass and some red rocks/sand, th
 * https://jeaninelucienne.files.wordpress.com/2013/10/dsc_2849.jpg
 * http://previews.123rf.com/images/kavram/kavram1111/kavram111100008/11111691-A-great-viaduct-Seaside-road-on-the-Pacific-coast-California-USA-Stock-Photo.jpg
 
+### Elminas Road
+
+A very typical road in the forest. However it's kind of tricky to traverse due changing ground elevation. It's in a forest very similar to Hamond.
+
+### Flowerspring
+
+An old town that became well known of it's morgue craft. The town lies by a steep hill, both at the base and on top of it. Traversing through the hill would prove really difficult if it wasn't for the tower that was constructed to ease travels. The town borders the great walls of Gram and a more recent large graveyard that serves as the last resting place for people around the coast. Despite the cheery name, the town is renown of its eerie atmosphere.
+
+### Gates of Gram and Gram Orchard
+
+The gates of Gram is a very large stone wall with huge iron doors that respond to a magical key. The magical doors were built to keep intruders out of castle Gram's vicinity. Beyond the gates lies the orchard that leads towards the cliff where the castle lies. By the time player reaches Gram, the area has been twisted and corrupted out of normal boundaries. Trees are crooked and almost leafless, grass and remaining leafs have become blue and purple. The ground is no longer flat, for it has changed shape as corrupted things have razed through it in mindless rage.
+
+### Gram Bridge
+
+The bridge that leads to castle Gram is mostly made out of stone. Old and rusty lantern posts stand at the sides. It's mainly just a straight road. By the time player arrives there, the bridge has been broken in places by the maddened monsters, so some jumping will occur. In the middle of the bridge is a small stone building that used to serve as a customs hut. Inside a small shrine has been erected.
+
+
+
 ### Other
 * http://celem.deviantart.com/art/Stock-Spring-Melt-456842840
 * http://tvurk.deviantart.com/art/The-Turning-Point-517740913
