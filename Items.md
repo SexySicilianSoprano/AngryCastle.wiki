@@ -97,7 +97,12 @@
 # Quest items
 
 ## Broken Magic Key
-* Description - 
+* Description - A magical key to the gates of Gram. The magical crystal is shattered.
+* Effect: When brought to the Mystic, you can further the story by doing a deed to the Mystic before she'll renew the key.
+
+## Intact Magic Key
+* Description - A magical key to the gates of Gram. The crystal's been renewed.
+* Effect: When brought to the gates of Gram, the doors will open.
 
 # consumables
 
