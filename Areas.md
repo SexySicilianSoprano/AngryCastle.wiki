@@ -128,6 +128,10 @@ The gates of Gram is a very large stone wall with huge iron doors that respond t
 
 The bridge that leads to castle Gram is mostly made out of stone. Old and rusty lantern posts stand at the sides. It's mainly just a straight road. By the time player arrives there, the bridge has been broken in places by the maddened monsters, so some jumping will occur. In the middle of the bridge is a small stone building that used to serve as a customs hut. Inside a small shrine has been erected.
 
+### Castle Gram
+
+An old castle that's currently serving as a burial ground for the imperial royalty, high-ranking officers and holy men. It's also used as an execution ground for villains, thieves, murderers and other criminals and the catacombs have a special place for their corpses, the Pit. The castle is not well maintained, walls have weakened and crumbled here and there. The ground is infertile, no plant lives there. The rain has corroded stone surfaces and caused a lot of moisture damage over the years of no maintenance.
+
 
 
 ### Other
