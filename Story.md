@@ -24,6 +24,24 @@ Grant fights his way through massive hordes of crazed enemies to reach the castl
 
 After a while of excavating he finds the Pit: a place where murderers' and defilers' rest in a pile. Why it was planted this deep, nobody knows. It's basically a hole in the ground. Grant feels the energies coming from the Pit and he feels like he should drop down there, even though he knows it's a one way ticket to death. He drops down the hole and falls through the shaft. He falls on a pile of corpses and once he looks up, he finds what he was looking for: the Spirit of Insanity. Its insane ramblings echo through The Pit, the voices of the dead howl in anguish as they're being sucked into the monstrosity. Grant steels himself to fight the thing. Miraculously, Grant manages to destroy the Spirit of Insanity. The Spirit explodes at it cannot compose itself, bringing the castle down with it. The castle collapses on itself and there's no sign of Grant's survival. Of course, everything is possible.
 
+### EPILOGUE
+
+Screen 1
+The castle/mausoleum(in the shorter version) is seen collapsing on itself as the fight ends. There's no mention of Grant escaping the building.
+
+Screen 2
+The undead are collapsing as magical influence won't hold them together any more.
+
+Screen 3
+Exhausted villagers and soldiers are shocked and relieved as they see their impending demise lift itself
+
+Screen 4
+Maddened mutants are seen looking at each other and themselves as they grasp out of mutation. It is noted that they will not revert back to original selves and they will go into hiding as they fear for themselves
+
+Screen 5
+A sky is seen clearing after the influence of Spirit of Insanity starts wearing off, the narrative wonders if the hero will ever come back to reclaim his rightful glory.
+
+
 ### MISC
 
 The plot will be delivered via small amounts of text and hints when speaking to NPCs, by events like finding town, that used to be fine, completely decimated. The story goes on while the player explores certain places in certain order. This triggers different events in the story and a new one will be available for exploration. The player should face tight situations, be under attack, need to find an item or a path to a place of interest and should always have a little clue available of what's going on.
